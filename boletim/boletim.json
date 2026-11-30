@@ -1,53 +1,53 @@
 {
-  "data": "2026-11-27",
-  "gerado_em": "2026-11-27T17:19:12-03:00",
-  "titulo": "Fechamento: Londres sobe 3%, mas dólar em queda segura o conilon",
-  "resumo": "O conilon fechou hoje a R$ 829,00 no CCCV, só R$ 1,00 acima de ontem: Londres subiu 3,1%, mas o dólar caiu forte para R$ 5,52. Os próximos meses ainda pagam menos que hoje (março/2027 cerca de R$ 821, -0,9%), pela colheita grande do Vietnã.",
+  "data": "2026-11-30",
+  "gerado_em": "2026-11-30T06:55:00-03:00",
+  "titulo": "Londres reage do menor preço em 3 anos; conilon segue perto de R$ 830",
+  "resumo": "O conilon fechou sexta (27) a R$ 829,00/saca no CCCV, quase estável (+R$ 1,00). Os vencimentos de Londres seguem pagando menos que hoje: de R$ 9 a R$ 33 a menos por saca até março de 2028, pela colheita grande do Vietnã.",
   "expectativa": {
     "mundo": {
       "tendencia": "queda",
-      "texto": "Londres teve o segundo dia de recuperação e se afastou da mínima de três anos, ajudada pela notícia de que produtores do Vietnã podem segurar vendas com preço baixo. Mesmo assim, todos os vencimentos seguintes continuam abaixo de hoje, porque a colheita do Vietnã ainda deve trazer muita oferta."
+      "texto": "Londres subiu na semana passada depois de chegar ao menor preço em 3 anos, porque fundos recompraram contratos e o produtor do Vietnã está segurando o café. Mas todos os vencimentos futuros ainda estão abaixo de hoje, porque a safra do Vietnã é grande e está no pico da colheita."
     },
     "espirito_santo": {
       "tendencia": "estavel",
-      "texto": "O CCCV parou de cair nesta semana e fica perto de R$ 830, R$ 72 abaixo da média do mês (R$ 901,22). A safra menor do ES e o produtor vendendo pouco seguram o preço, mas o dólar mais baixo tira força das altas de Londres quando convertidas para reais."
+      "texto": "O CCCV parou de cair nos últimos dias, em torno de R$ 824 a R$ 829. As lavouras do ES estão em boa condição e com chuva na média; o dólar mais baixo (R$ 5,56) tira força do preço em reais, enquanto o risco de El Niño na próxima florada ajuda a segurar."
     }
   },
   "conilon": {
     "preco_hoje": 829.0,
-    "variacao_dia": "subiu R$ 1,00 (+0,1%) em relação ao pregão anterior (R$ 828,00)",
+    "variacao_dia": "subiu R$ 1,00 (+0,1%) em relação ao pregão anterior (R$ 828,00); preço do CCCV de sexta, 27/11",
     "tendencia_futuro": "queda",
-    "texto_futuro": "Londres fechou a US$ 2.946 por tonelada (+3,1% no dia). Os vencimentos seguintes pagam um pouco menos que hoje. Convertido para o CCCV: março/2027 daria cerca de R$ 821,38 (R$ 7,62 a menos, -0,9%), maio/2027 cerca de R$ 816,74 (-1,5%), julho/2027 cerca de R$ 812,77 (-2,0%) e março/2028 cerca de R$ 799,85 (R$ 29,15 a menos, -3,5%). A diferença é pequena: o mercado não paga para esperar, mas também não aponta um tombo.",
-    "curto_prazo": "Próximas semanas: Londres subiu dois dias seguidos depois de cair cerca de 9% no mês, e os fundos, que apostam na queda, podem recomprar e puxar repiques rápidos. Por outro lado, o Vietnã está no pico da colheita e cada alta tende a encontrar venda. O dólar também pesa: ele caiu cerca de 4% hoje com a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda, e um dólar mais baixo reduz o preço do café em reais.",
-    "medio_prazo": "3 a 6 meses (até maio): o preço tende a ficar perto ou um pouco abaixo do de hoje se a safra do Vietnã se confirmar grande. Do lado da alta: a safra de conilon do ES de 2026 foi menor, o produtor vietnamita pode segurar vendas e o clima no norte do ES na formação da safra 2027 ainda precisa ser acompanhado. Se o dólar continuar caindo, o preço em reais fica mais difícil de subir."
+    "texto_futuro": "Convertendo Londres para reais no CCCV, março/27 sai por cerca de R$ 819,66 (-1,1%), julho/27 por R$ 811,99 (-2,1%) e março/28 por R$ 796,32 (-3,9%). Ou seja, o mercado paga um pouco menos que hoje para os próximos meses, e a diferença aumenta quanto mais longe.",
+    "curto_prazo": "Próximas semanas: depois de 13 quedas seguidas, Londres teve uma recuperação (de US$ 2.709 para cerca de US$ 2.956/t). Pode continuar subindo se o vietnamita seguir vendendo pouco antes do Tet (fevereiro), mas pode voltar a cair se as vendas do Vietnã acelerarem. Um dólar mais baixo limita a alta em reais.",
+    "medio_prazo": "3 a 6 meses: a tendência mostrada pela bolsa é de preço um pouco abaixo de hoje, por causa da oferta maior do Vietnã. O que pode mudar isso é o clima: o El Niño pode trazer calor e chuva irregular no ES e no Sudeste da Ásia e afetar a safra 2027."
   },
   "arabica": {
     "preco_hoje": 1581.0,
     "tendencia_futuro": "queda",
-    "texto": "No CCCV de hoje, o arábica dura fechou em R$ 1.581,00 (-R$ 13,00, -0,8%) e o rio em R$ 1.135,00 (-R$ 6,00, -0,5%). Nova York subiu 1,9% no pregão curto pós-feriado, a 275,25 centavos de dólar por libra-peso, mas a queda do dólar anulou a alta em reais. Os vencimentos longos pagam bem menos: maio/2027 equivale a cerca de R$ 1.530,25 (-3,2%) e março/2028 a R$ 1.382,38 (-12,6%), porque a bolsa espera safra grande do Brasil em 2027."
+    "texto": "No CCCV, a dura fechou sexta a R$ 1.581,00 (-R$ 13,00) e a rio a R$ 1.135,00 (-R$ 6,00). Nova York está em 277,30 centavos/libra e subiu na semana, mas os vencimentos de maio/27 a março/28 pagam de 3% a 12% menos que hoje em reais, com mais café certificado nos estoques da bolsa."
   },
   "fatores": [
-    {"fator": "Dólar em forte queda", "efeito": "baixa", "explicacao": "O dólar caiu para R$ 5,52 com a indicação de Trabuco para a Fazenda, e isso diminui o valor do café em reais, mesmo com a bolsa subindo."},
-    {"fator": "Repique em Londres", "efeito": "alta", "explicacao": "O robusta subiu 3,1% hoje, para US$ 2.946 por tonelada, e se afastou da mínima de três anos (US$ 2.734)."},
-    {"fator": "Colheita do Vietnã", "efeito": "baixa", "explicacao": "A colheita está no pico e as exportações vêm fortes, o que mantém os próximos meses abaixo do preço de hoje."},
-    {"fator": "Produtor retraído", "efeito": "alta", "explicacao": "Produtores do Vietnã falam em segurar vendas se o preço continuar caindo, e no Brasil o ritmo de vendas também é lento."},
-    {"fator": "Chuva no Brasil", "efeito": "baixa", "explicacao": "A chuva no ES e em Minas favorece as lavouras da próxima safra, o que reduz o medo de quebra."}
+    {"fator": "Colheita do Vietnã", "efeito": "baixa", "explicacao": "A colheita está no pico e a safra deve crescer cerca de 5%, o que aumenta a oferta de robusta."},
+    {"fator": "Vietnamita segurando o café", "efeito": "alta", "explicacao": "Produtores do Vietnã vendem pouco esperando preço melhor, e isso ajudou Londres a se recuperar."},
+    {"fator": "Fundos vendidos", "efeito": "alta", "explicacao": "Os fundos estão com a maior aposta na queda em quase 4 anos; quando recompram, o preço sobe rápido."},
+    {"fator": "Dólar em queda", "efeito": "baixa", "explicacao": "O dólar caiu de cerca de R$ 5,93 para R$ 5,56 em uma semana, e isso reduz o preço do café em reais."},
+    {"fator": "Clima no ES", "efeito": "neutro", "explicacao": "Lavouras do ES e da Bahia em boa condição e chuva na média; o risco de El Niño fica no radar para a florada."},
+    {"fator": "Estoques de arábica na bolsa", "efeito": "baixa", "explicacao": "Os estoques certificados de arábica em Nova York subiram na semana, o que pesa no arábica."}
   ],
-  "commodities": "O dólar fechou em R$ 5,52, queda de cerca de 4% no dia e de 7% na semana, e foi o que impediu o conilon de acompanhar Londres. Açúcar (+2,6%) e cacau (+0,8%) também subiram, mas não mudam o rumo do café.",
+  "commodities": "O dólar mais baixo (R$ 5,56) é o que mais pesa no café em reais. Açúcar, cacau, milho e soja subiram no último pregão, sem efeito direto no café.",
   "o_que_observar": [
-    "Se Londres continua subindo na segunda-feira ou volta a cair",
-    "Rumo do dólar depois da indicação de Trabuco para a Fazenda",
-    "Ritmo de vendas e exportações do Vietnã em dezembro",
-    "Pegamento do conilon no norte do ES depois das chuvas",
-    "Relatório dos fundos (COT) desta sexta"
+    "Se o CCCV desta segunda confirma a parada da queda perto de R$ 830",
+    "Ritmo de vendas dos produtores do Vietnã",
+    "Dólar: se continuar caindo, o preço em reais sofre",
+    "Chuva e calor no norte do ES (El Niño)",
+    "Estoques certificados de arábica em Nova York"
   ],
   "noticias": [
-    {"titulo": "Dólar recua para R$ 5,5156 com efeito Trabuco e acumula queda de 7% na semana", "resumo": "O dólar fechou a sexta em queda de quase 4%, após a confirmação de Luiz Carlos Trabuco como futuro ministro da Fazenda.", "fonte": "Money Times", "url": "https://www.moneytimes.com.br/dolar-recua-para-os-r-55156-com-efeito-trabuco-e-acumula-queda-de-7-na-semana-davs/", "data": "2026-11-27"},
-    {"titulo": "Dólar cai mais de 4% e é negociado abaixo de R$ 5,50 após Trabuco na Fazenda", "resumo": "Pela manhã o dólar chegou perto de R$ 5,48 e a bolsa brasileira subiu forte com a notícia.", "fonte": "TVT News", "url": "https://tvtnews.com.br/dolar-hoje-27-novembro-2026-com-trabuco-fazenda/", "data": "2026-11-27"},
-    {"titulo": "Robusta coffee up off 3-year low, cocoa, sugar hit near one-month peaks", "resumo": "O robusta subiu em Londres saindo da mínima de três anos, com produtores do Vietnã cogitando segurar vendas se o preço cair mais.", "fonte": "Reuters (TradingView)", "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N4770NI:0-robusta-coffee-up-off-3-year-low-cocoa-sugar-hit-near-one-month-peaks/", "data": "2026-11-26"},
-    {"titulo": "Robusta coffee sets three-year low", "resumo": "Na quarta, o robusta caiu ao menor nível em três anos com a colheita do Vietnã ganhando ritmo.", "fonte": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40450759/robusta-coffee-sets-three-year-low", "data": "2026-11-26"},
-    {"titulo": "Vietnam coffee FOB prices hold firm as global robusta slides", "resumo": "O robusta no interior do Vietnã caiu e as exportações de outubro subiram mais de 50% no ano.", "fonte": "CMB News", "url": "https://commodity-board.com/vietnam-coffee-fob-prices-firm-despite-global-robusta-sell-off", "data": "2026-11-22"},
-    {"titulo": "Chuva pode superar 100 mm no ES até domingo; veja regiões em atenção", "resumo": "A Defesa Civil previu 100 a 130 mm em várias regiões do ES nesta semana e 60 a 80 mm no Norte.", "fonte": "Capixaba da Gema", "url": "https://capixabadagema.com.br/chuva-espirito-santo-23-29-novembro-2026-alerta/", "data": "2026-11-23"}
+    {"titulo": "Robusta se afasta ainda mais da mínima de 3 anos", "resumo": "Londres subiu 3,7% na sexta, para US$ 2.936/t, com produtores do Vietnã vendendo pouco antes do Tet.", "fonte": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low?v=a_KhACU7ZZZ5VJypS3dGDwxt", "data": "2026-11-29"},
+    {"titulo": "Café robusta tem recuperação técnica em Londres após 13 sessões de perdas", "resumo": "Fundos recompraram contratos e os estoques certificados de robusta caíram, ajudando a alta.", "fonte": "Safras & Mercado", "url": "https://safras.com.br/cafe-robusta-tem-recuperacao-tecnica-em-londres-apos-13-sessoes-consecutivas-de-perdas", "data": "2026-11-26"},
+    {"titulo": "Café conilon perde R$ 95 por saca em dez dias", "resumo": "Conilon tipo 7 caiu de R$ 920 para R$ 825 em dez dias, com mais oferta mundial; lavouras do ES em boa condição.", "fonte": "TC Online", "url": "https://tconline.com.br/cafe-conilon-perde-r-95-por-saca-em-dez-dias/", "data": "2026-11-27"},
+    {"titulo": "Preços FOB do café no Vietnã sobem com a recuperação do robusta", "resumo": "Colheita no pico, clima seco favorável e produtores retendo parte da safra no Planalto Central.", "fonte": "CMB News", "url": "https://commodity-board.com/vietnam-coffee-fob-prices-edge-higher-as-robusta-rebounds", "data": "2026-11-29"},
+    {"titulo": "Relatório semanal do café: 24 de novembro", "resumo": "Estoques certificados de arábica subiram na semana e o El Niño ainda ameaça a safra 2027.", "fonte": "Cal's Coffee", "url": "https://www.calscoffee.com/coffee-reports/weekly-coffee-report-24-november-2026/", "data": "2026-11-24"}
   ],
   "aviso": "Análise informativa baseada nos preços do dia e em notícias. Não é recomendação de compra ou venda."
 }
