@@ -1,9 +1,7 @@
 {
   "novidades": [
-    "Atualização automática: o app avisa quando sai versão nova e mostra o que mudou",
-    "Botão para baixar e instalar a versão nova direto do celular"
+    "Tela inicial nova: cotação do CCCV (conilon, arábica rio e arábica dura) e das bolsas (robusta Londres, arábica Nova York e dólar) em quadros lado a lado, com a variação do dia",
+    "Valor das suas sacas de conilon logo acima do que o mercado espera"
   ],
-  "correcoes": [
-    "Cotação do CCCV na virada do mês: no dia 1º, enquanto o CCCV não publica o preço do mês novo, o app mostra o último preço do mês anterior em vez de dar erro"
-  ]
+  "correcoes": []
 }
