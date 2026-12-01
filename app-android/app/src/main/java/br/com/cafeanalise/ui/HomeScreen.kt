@@ -77,8 +77,6 @@ fun HomeScreen(state: UiState, settings: Settings, onOpenBoletim: () -> Unit = {
         // ---------------- Bolsas: robusta Londres, arábica NY e dólar
         item { BolsaTiles(state) }
 
-        // ---------------- Conilon hoje: preço, dia anterior, valor das sacas e o que o mercado espera
-        item { ConilonSummary(state, settings) { aberto = CccvProduct.CONILON } }
 
         // ---------------- Boletim do dia (agente)
         state.boletim?.getOrNull()?.takeIf { it.disponivel }?.let { b ->
@@ -222,89 +220,6 @@ private fun CccvRow(name: String, price: Double?, previous: Double?, bolsa: Doub
     )
 }
 
-/**
- * Resumo em linguagem simples: preço do conilon no CCCV, se subiu ou caiu, quanto valem as sacas
- * e para onde o mercado futuro de Londres aponta.
- */
-@Composable
-private fun ConilonSummary(state: UiState, settings: Settings, onDetalhes: () -> Unit) {
-    val c = state.cccv?.getOrNull()
-    val last = c?.last
-    val price = last?.conilon
-    val prev = c?.previous?.conilon
-    SectionCard {
-        CardLabel("CONILON HOJE", last?.let { "CCCV · ${c?.lastLabel ?: ""}" })
-        if (price == null) {
-            Text(if (state.cccv == null) "Carregando…" else "Preço do conilon indisponível no momento.", color = Muted)
-            return@SectionCard
-        }
-        Row(verticalAlignment = Alignment.Bottom) {
-            Text(brl(price), fontSize = 34.sp, fontWeight = FontWeight.Bold, color = Gold)
-            Text("  a saca", fontSize = 15.sp, color = Muted, modifier = Modifier.padding(bottom = 6.dp))
-        }
-        if (prev != null && prev > 0) {
-            VariacaoTexto(price, prev)
-            Text(
-                "Dia anterior (${c?.previousLabel ?: ""}): ${brl(prev)}",
-                fontSize = 14.sp, color = Muted, modifier = Modifier.padding(top = 2.dp),
-            )
-        }
-        val sacas = settings.sacas
-        if (sacas > 0) {
-            Row(
-                Modifier.fillMaxWidth().padding(top = 10.dp)
-                    .background(Gold.copy(alpha = 0.10f), RoundedCornerShape(12.dp)).padding(horizontal = 12.dp, vertical = 10.dp),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Text(
-                    "Suas ${sacas.fmt(if (sacas % 1.0 == 0.0) 0 else 1)} sacas hoje",
-                    fontSize = 14.sp, color = TextMain, modifier = Modifier.weight(1f),
-                )
-                Text(brl(price * sacas), fontSize = 17.sp, fontWeight = FontWeight.Bold, color = Gold)
-            }
-        }
-        RowDivider()
-        Text("O que o mercado espera", fontSize = 13.sp, color = Muted, modifier = Modifier.padding(top = 8.dp))
-
-        // "O que o mercado espera": escrito pelo agente (mundo + Espírito Santo) quando houver boletim;
-        // senão, texto automático a partir da curva de Londres.
-        val tvf = todayVsFuture(state, Market.ROBUSTA)
-        val bol = state.boletim?.getOrNull()?.takeIf { it.disponivel && it.temExpectativa }
-        if (bol != null) {
-            ExpectativaBloco("MUNDO", bol.mundoTendencia, bol.mundoTexto)
-            ExpectativaBloco("ESPÍRITO SANTO", bol.esTendencia, bol.esTexto)
-            if (tvf != null && tvf.points.isNotEmpty() && tvf.inCccv) {
-                val min = tvf.points.minOf { it.second }
-                val max = tvf.points.maxOf { it.second }
-                Text(
-                    "Mercado futuro de Londres até ${tvf.points.last().first.expiry.label()}: conilon entre ${brl(min)} e ${brl(max)} a saca. " +
-                        "Análise de IA (${boletimDataLabel(bol).lowercase()}), não é garantia.",
-                    fontSize = 12.sp, color = Muted, modifier = Modifier.padding(top = 8.dp),
-                )
-            }
-        } else if (tvf != null && tvf.points.isNotEmpty()) {
-            val (_, b) = readingVsToday(tvf)
-            val (icon, word, color) = when {
-                b < 0 -> Triple("▼", "MENOR que hoje", Down)
-                b > 0 -> Triple("▲", "MAIOR que hoje", Up)
-                else -> Triple("▶", "parecido com hoje", Muted)
-            }
-            val min = tvf.points.minOf { it.second }
-            val max = tvf.points.maxOf { it.second }
-            Text("$icon Preço futuro $word", fontSize = 17.sp, fontWeight = FontWeight.Bold, color = color, modifier = Modifier.padding(top = 10.dp))
-            Text(
-                "Nos próximos meses (até ${tvf.points.last().first.expiry.label()}), o mercado de Londres indica " +
-                    (if (tvf.inCccv) "o conilon entre ${brl(min)} e ${brl(max)} a saca" else "a robusta entre ${min.fmt(0)} e ${max.fmt(0)} US$/t") +
-                    ". É uma estimativa do mercado, não uma garantia.",
-                fontSize = 13.sp, color = Muted, modifier = Modifier.padding(top = 2.dp),
-            )
-        }
-        androidx.compose.material3.TextButton(onClick = onDetalhes, modifier = Modifier.padding(top = 4.dp)) {
-            Text("Ver últimos dias e previsão futura  ›", color = Gold, fontWeight = FontWeight.SemiBold)
-        }
-    }
-}
-
 /** "▲ Subiu R$ 12,00 (+0,8%) desde o dia anterior". */
 @Composable
 private fun VariacaoTexto(price: Double, prev: Double) {
@@ -374,6 +289,7 @@ private fun UpdateCard(v: br.com.cafeanalise.data.AppVersion) {
 private data class Tile(
     val label: String,
     val sub: String,
+    val moeda: String?,
     val value: String?,
     val unit: String?,
     val changePct: Double?,
@@ -415,10 +331,16 @@ private fun PriceTile(t: Tile, modifier: Modifier) {
         Text(t.label, fontSize = 13.sp, color = if (t.destaque) Gold else TextMain, fontWeight = FontWeight.SemiBold, maxLines = 1)
         Text(t.sub, fontSize = 11.sp, color = if (t.destaque) Gold.copy(alpha = 0.8f) else Muted, maxLines = 1)
         val v = t.value ?: "—"
-        Text(
-            v, fontSize = if (v.length >= 8) 16.sp else 19.sp, fontWeight = FontWeight.Bold, softWrap = false,
-            color = if (t.destaque) Gold else TextMain, maxLines = 1, modifier = Modifier.padding(top = 6.dp),
-        )
+        Row(verticalAlignment = Alignment.Bottom, modifier = Modifier.padding(top = 6.dp)) {
+            if (t.moeda != null && t.value != null) Text(
+                t.moeda + " ", fontSize = 12.sp, fontWeight = FontWeight.SemiBold, maxLines = 1,
+                color = if (t.destaque) Gold else Muted, modifier = Modifier.padding(bottom = 2.dp),
+            )
+            Text(
+                v, fontSize = if (v.length >= 7) 17.sp else 19.sp, fontWeight = FontWeight.Bold, softWrap = false,
+                color = if (t.destaque) Gold else TextMain, maxLines = 1,
+            )
+        }
         if (t.unit != null) Text(t.unit, fontSize = 10.sp, color = Muted, maxLines = 1)
         val p = t.changePct
         Box(
@@ -450,11 +372,11 @@ private fun CccvTiles(state: UiState, onOpen: (CccvProduct) -> Unit) {
     fun pct(a: Double?, b: Double?) = if (a != null && b != null && b != 0.0) (a / b - 1) * 100 else null
     TilesCard(
         titulo = "COTAÇÃO CCCV",
-        sub = if (c != null && last != null) "${c.lastLabel} · R$/saca" else "R$/saca",
+        sub = if (c != null && last != null) c.lastLabel else null,
         tiles = listOf(
-            Tile("Conilon", "tipo 7/8", last?.conilon?.fmt(2), null, pct(last?.conilon, prev?.conilon), destaque = true) { onOpen(CccvProduct.CONILON) },
-            Tile("Arábica", "rio", last?.rio?.fmt(2), null, pct(last?.rio, prev?.rio)) { onOpen(CccvProduct.RIO) },
-            Tile("Arábica", "dura", last?.dura?.fmt(2), null, pct(last?.dura, prev?.dura)) { onOpen(CccvProduct.DURA) },
+            Tile("Conilon", "tipo 7/8", "R$", last?.conilon?.reais(), "por saca", pct(last?.conilon, prev?.conilon), destaque = true) { onOpen(CccvProduct.CONILON) },
+            Tile("Arábica", "rio", "R$", last?.rio?.reais(), "por saca", pct(last?.rio, prev?.rio)) { onOpen(CccvProduct.RIO) },
+            Tile("Arábica", "dura", "R$", last?.dura?.reais(), "por saca", pct(last?.dura, prev?.dura)) { onOpen(CccvProduct.DURA) },
         ),
         dica = if (last != null) "Toque num café para ver os últimos dias e a previsão futura." else null,
         erro = when {
@@ -475,9 +397,9 @@ private fun BolsaTiles(state: UiState) {
         titulo = "BOLSAS",
         sub = "atraso de ~15 min",
         tiles = listOf(
-            Tile("Robusta", "Londres", rob?.price?.fmt(0), "US$/t", rob?.changePct),
-            Tile("Arábica", "Nova York", ara?.price?.fmt(2), "US¢/lb", ara?.changePct),
-            Tile("Dólar", "comercial", fx?.bid?.fmt(3), "R$", fx?.changePct),
+            Tile("Robusta", "Londres", "US$", rob?.price?.fmt(0), "por tonelada", rob?.changePct),
+            Tile("Arábica", "Nova York", "US¢", ara?.price?.fmt(2), "por libra-peso", ara?.changePct),
+            Tile("Dólar", "comercial", "R$", fx?.bid?.fmt(3), "por US$ 1", fx?.changePct),
         ),
     )
 }
@@ -528,18 +450,6 @@ private fun ProdutoSheet(state: UiState, settings: Settings, p: CccvProduct, onC
                 VariacaoTexto(price, prev)
                 Text("Dia anterior (${d.day} de ${m.lowercase()}): ${brl(prev)}", fontSize = 14.sp, color = Muted, modifier = Modifier.padding(top = 2.dp))
             }
-            val sacas = settings.sacas
-            if (sacas > 0) {
-                Row(
-                    Modifier.fillMaxWidth().padding(top = 10.dp)
-                        .background(Gold.copy(alpha = 0.10f), RoundedCornerShape(12.dp)).padding(horizontal = 12.dp, vertical = 10.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Text("${sacas.fmt(if (sacas % 1.0 == 0.0) 0 else 1)} sacas hoje", fontSize = 14.sp, color = TextMain, modifier = Modifier.weight(1f))
-                    Text(brl(price * sacas), fontSize = 17.sp, fontWeight = FontWeight.Bold, color = Gold)
-                }
-            }
-
             // ---------- Últimos dias
             Text("ÚLTIMOS DIAS", fontSize = 12.sp, color = Gold, fontWeight = FontWeight.Bold, letterSpacing = 1.sp, modifier = Modifier.padding(top = 18.dp, bottom = 4.dp))
             val ultimos = dias.takeLast(6)
@@ -607,3 +517,6 @@ private fun ProdutoSheet(state: UiState, settings: Settings, p: CccvProduct, onC
         }
     }
 }
+
+/** Preço do CCCV no quadro: sem centavos quando é valor redondo (cabe melhor ao lado do "R$"). */
+private fun Double.reais(): String = if (this % 1.0 == 0.0) fmt(0) else fmt(2)
