@@ -5,6 +5,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.mutableStateOf
@@ -331,14 +333,19 @@ private fun PriceTile(t: Tile, modifier: Modifier) {
         Text(t.label, fontSize = 13.sp, color = if (t.destaque) Gold else TextMain, fontWeight = FontWeight.SemiBold, maxLines = 1)
         Text(t.sub, fontSize = 11.sp, color = if (t.destaque) Gold.copy(alpha = 0.8f) else Muted, maxLines = 1)
         val v = t.value ?: "—"
+        // Diminui a fonte até o valor caber inteiro no quadro (nunca corta, mesmo com letra grande no celular)
+        var escala by remember(v) { mutableStateOf(1f) }
+        var pronto by remember(v) { mutableStateOf(false) }
         Row(verticalAlignment = Alignment.Bottom, modifier = Modifier.padding(top = 6.dp)) {
             if (t.moeda != null && t.value != null) Text(
-                t.moeda + " ", fontSize = 12.sp, fontWeight = FontWeight.SemiBold, maxLines = 1,
+                t.moeda + " ", fontSize = 12.sp * escala, fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false,
                 color = if (t.destaque) Gold else Muted, modifier = Modifier.padding(bottom = 2.dp),
             )
             Text(
-                v, fontSize = if (v.length >= 7) 17.sp else 19.sp, fontWeight = FontWeight.Bold, softWrap = false,
+                v, fontSize = 19.sp * escala, fontWeight = FontWeight.Bold, softWrap = false,
                 color = if (t.destaque) Gold else TextMain, maxLines = 1,
+                modifier = Modifier.drawWithContent { if (pronto) drawContent() },
+                onTextLayout = { r -> if (r.hasVisualOverflow && escala > 0.45f) escala *= 0.92f else pronto = true },
             )
         }
         if (t.unit != null) Text(t.unit, fontSize = 10.sp, color = Muted, maxLines = 1)
@@ -374,7 +381,7 @@ private fun CccvTiles(state: UiState, onOpen: (CccvProduct) -> Unit) {
         titulo = "COTAÇÃO CCCV",
         sub = if (c != null && last != null) c.lastLabel else null,
         tiles = listOf(
-            Tile("Conilon", "tipo 7/8", "R$", last?.conilon?.reais(), "por saca", pct(last?.conilon, prev?.conilon), destaque = true) { onOpen(CccvProduct.CONILON) },
+            Tile("Conilon", "tipo 7/8", "R$", last?.conilon?.reais(), "por saca", pct(last?.conilon, prev?.conilon)) { onOpen(CccvProduct.CONILON) },
             Tile("Arábica", "rio", "R$", last?.rio?.reais(), "por saca", pct(last?.rio, prev?.rio)) { onOpen(CccvProduct.RIO) },
             Tile("Arábica", "dura", "R$", last?.dura?.reais(), "por saca", pct(last?.dura, prev?.dura)) { onOpen(CccvProduct.DURA) },
         ),
@@ -450,6 +457,13 @@ private fun ProdutoSheet(state: UiState, settings: Settings, p: CccvProduct, onC
                 VariacaoTexto(price, prev)
                 Text("Dia anterior (${d.day} de ${m.lowercase()}): ${brl(prev)}", fontSize = 14.sp, color = Muted, modifier = Modifier.padding(top = 2.dp))
             }
+            // ---------- Expectativa do agente (o boletim é focado no conilon)
+            val bol = state.boletim?.getOrNull()?.takeIf { it.disponivel && it.temExpectativa }
+            if (p == CccvProduct.CONILON && bol != null) {
+                Text("O QUE O MERCADO ESPERA", fontSize = 12.sp, color = Gold, fontWeight = FontWeight.Bold, letterSpacing = 1.sp, modifier = Modifier.padding(top = 18.dp))
+                ExpectativaBloco("MUNDO", bol.mundoTendencia, bol.mundoTexto)
+                ExpectativaBloco("ESPÍRITO SANTO", bol.esTendencia, bol.esTexto)
+            }
             // ---------- Últimos dias
             Text("ÚLTIMOS DIAS", fontSize = 12.sp, color = Gold, fontWeight = FontWeight.Bold, letterSpacing = 1.sp, modifier = Modifier.padding(top = 18.dp, bottom = 4.dp))
             val ultimos = dias.takeLast(6)
@@ -503,13 +517,6 @@ private fun ProdutoSheet(state: UiState, settings: Settings, p: CccvProduct, onC
                 }
             }
 
-            // ---------- Expectativa do agente (o boletim é focado no conilon)
-            val bol = state.boletim?.getOrNull()?.takeIf { it.disponivel && it.temExpectativa }
-            if (p == CccvProduct.CONILON && bol != null) {
-                Text("O QUE O MERCADO ESPERA", fontSize = 12.sp, color = Gold, fontWeight = FontWeight.Bold, letterSpacing = 1.sp, modifier = Modifier.padding(top = 20.dp))
-                ExpectativaBloco("MUNDO", bol.mundoTendencia, bol.mundoTexto)
-                ExpectativaBloco("ESPÍRITO SANTO", bol.esTendencia, bol.esTexto)
-            }
             Text(
                 "Estimativa do mercado, não é garantia de preço.",
                 fontSize = 12.sp, color = Muted, modifier = Modifier.padding(top = 16.dp),
