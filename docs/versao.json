@@ -1,14 +1,12 @@
 {
-  "versionCode": 101,
-  "versionName": "1.101",
-  "data": "2026-12-01T11:17:54-03:00",
+  "versionCode": 106,
+  "versionName": "1.106",
+  "data": "2026-12-01T12:20:02-03:00",
   "apk_url": "https://github.com/gustavosarti/cafe-analise-dados/releases/latest/download/CafeAnalise.apk",
-  "notas": "App: atualização automática com build no GitHub e aviso de versão nova",
+  "notas": "Nova tela inicial: quadros do CCCV e das bolsas, detalhes ao tocar no café e APK de teste pelo ramo teste",
   "novidades": [
-    "Atualização automática: o app avisa quando sai versão nova e mostra o que mudou",
-    "Botão para baixar e instalar a versão nova direto do celular"
+    "Tela inicial nova: cotação do CCCV (conilon, arábica rio e arábica dura) e das bolsas (robusta Londres, arábica Nova York e dólar) em quadros lado a lado, com a moeda e a variação do dia",
+    "Toque num café do CCCV para ver o preço de hoje, o do dia anterior, os últimos dias e a previsão futura"
   ],
-  "correcoes": [
-    "Cotação do CCCV na virada do mês: no dia 1º, enquanto o CCCV não publica o preço do mês novo, o app mostra o último preço do mês anterior em vez de dar erro"
-  ]
+  "correcoes": []
 }
