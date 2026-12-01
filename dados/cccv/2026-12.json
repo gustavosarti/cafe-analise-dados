@@ -1,0 +1,18 @@
+{
+ "mes": "dezembro",
+ "ano": 2026,
+ "unidade": "R$/saca 60 kg",
+ "dias": [
+  {
+   "dia": 1,
+   "dura": 1528.0,
+   "rio": 1090.0,
+   "conilon": 822.0
+  }
+ ],
+ "media_mes": {
+  "dura": 1528.0,
+  "rio": 1090.0,
+  "conilon": 822.0
+ }
+}
