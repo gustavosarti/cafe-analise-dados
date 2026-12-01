@@ -5,7 +5,8 @@ name: Compilar e publicar o app
 # para avisar que há versão nova.
 on:
   push:
-    branches: [main]
+    # main = versão oficial (Release + aviso no app); teste = APK de teste (pré-release, sem aviso)
+    branches: [main, teste]
     paths:
       - "app-android/**"
       - ".github/workflows/app.yml"
@@ -73,7 +74,19 @@ jobs:
           print("\n**Baixar:** CafeAnalise.apk (abaixo). Instale por cima da versão anterior.")
           EOF
 
+      - name: Publicar APK de teste (ramo teste)
+        if: github.ref == 'refs/heads/teste'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "teste-v$VERSION_NAME" "$RUNNER_TEMP/CafeAnalise.apk" \
+            --target teste \
+            --title "TESTE Café Análise $VERSION_NAME" \
+            --notes-file "$RUNNER_TEMP/notas.md" \
+            --prerelease --latest=false
+
       - name: Publicar release
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -83,6 +96,7 @@ jobs:
             --latest
 
       - name: Atualizar docs/versao.json
+        if: github.ref == 'refs/heads/main'
         run: |
           python3 - <<'EOF'
           import json, datetime, os
