@@ -1,0 +1,14 @@
+{
+  "versionCode": 101,
+  "versionName": "1.101",
+  "data": "2026-12-01T11:17:54-03:00",
+  "apk_url": "https://github.com/gustavosarti/cafe-analise-dados/releases/latest/download/CafeAnalise.apk",
+  "notas": "App: atualização automática com build no GitHub e aviso de versão nova",
+  "novidades": [
+    "Atualização automática: o app avisa quando sai versão nova e mostra o que mudou",
+    "Botão para baixar e instalar a versão nova direto do celular"
+  ],
+  "correcoes": [
+    "Cotação do CCCV na virada do mês: no dia 1º, enquanto o CCCV não publica o preço do mês novo, o app mostra o último preço do mês anterior em vez de dar erro"
+  ]
+}
