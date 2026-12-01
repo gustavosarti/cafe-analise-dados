@@ -1,0 +1,13 @@
+{
+  "versionCode": 107,
+  "versionName": "1.107",
+  "data": "2026-12-01T12:34:04-03:00",
+  "apk_url": "https://github.com/gustavosarti/cafe-analise-dados/releases/download/teste-v1.107/CafeAnalise.apk",
+  "notas": "Versão de teste",
+  "novidades": [
+    "Atualizar ficou mais fácil: o app baixa a versão nova sozinho e só pede para tocar em Atualizar na tela do Android"
+  ],
+  "correcoes": [
+    "Valores das cotações não ficam mais cortados nos quadros em celulares com letra grande"
+  ]
+}
