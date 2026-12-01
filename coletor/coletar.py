@@ -26,6 +26,8 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 LB_POR_SACA = 132.277
 TZ_BR = dt.timezone(dt.timedelta(hours=-3))
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MESES_PT = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
+            "setembro", "outubro", "novembro", "dezembro"]
 MESES = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"]
 ERROS = []
 
@@ -100,15 +102,38 @@ def cccv():
                 dias.append({"dia": int(cels[0]), "dura": vals[0], "rio": vals[1], "conilon": vals[2]})
         elif cels[0].lower().startswith("m") and "dia" in cels[0].lower():
             media = {"dura": vals[0], "rio": vals[1], "conilon": vals[2]}
-    if not dias:
-        raise RuntimeError("tabela do CCCV não encontrada")
     dias.sort(key=lambda d: d["dia"])
+    mes = titulo.group(1).lower() if titulo else None
+    ano = int(titulo.group(2)) if titulo else None
+    num = MESES_PT.index(mes) + 1 if mes in MESES_PT else None
+
+    # Guarda a tabela de cada mês: o site só mostra o mês atual, e no começo do mês ela vem vazia.
+    pasta = os.path.join(RAIZ, "dados", "cccv")
+    os.makedirs(pasta, exist_ok=True)
+    if dias and num and ano:
+        with open(os.path.join(pasta, f"{ano}-{num:02d}.json"), "w", encoding="utf-8") as f:
+            json.dump({"mes": mes, "ano": ano, "unidade": "R$/saca 60 kg", "dias": dias, "media_mes": media}, f, ensure_ascii=False, indent=1)
+
+    # Mês anterior (do arquivo salvo) para ter "último" e "anterior" na virada do mês.
+    anteriores = []
+    if num and ano:
+        pa, pm = (ano, num - 1) if num > 1 else (ano - 1, 12)
+        arq = os.path.join(pasta, f"{pa}-{pm:02d}.json")
+        if os.path.exists(arq):
+            with open(arq, encoding="utf-8") as f:
+                ant = json.load(f)
+            anteriores = [dict(d, mes=ant["mes"], ano=ant["ano"]) for d in ant.get("dias", [])]
+    atuais = [dict(d, mes=mes, ano=ano) for d in dias]
+    todos = anteriores + atuais
+    if not todos:
+        raise RuntimeError("tabela do CCCV não encontrada")
     return {
-        "mes": titulo.group(1).lower() if titulo else None,
-        "ano": int(titulo.group(2)) if titulo else None,
+        "mes": mes,
+        "ano": ano,
         "unidade": "R$/saca 60 kg",
-        "ultimo": dias[-1],
-        "anterior": dias[-2] if len(dias) > 1 else None,
+        "ultimo": todos[-1],
+        "anterior": todos[-2] if len(todos) > 1 else None,
+        "ultimo_e_do_mes_anterior": not dias,
         "dias": dias,
         "media_mes": media,
     }

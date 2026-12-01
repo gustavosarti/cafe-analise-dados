@@ -22,7 +22,10 @@ Diga o que o mercado está mostrando e quais fatores podem puxar o preço para c
 ## Passo 1: ler os números (nunca invente números)
 
 Leia `dados/mercado.json`, gerado automaticamente pelo coletor. Ele traz:
-- `cccv`: preços físicos de Vitória em R$/saca (`ultimo`, `anterior`, `dias` do mês, `media_mes`);
+- `cccv`: preços físicos de Vitória em R$/saca (`ultimo`, `anterior`, `dias` do mês, `media_mes`). `ultimo` e
+  `anterior` trazem `mes`/`ano`; no começo do mês, antes de o CCCV publicar o primeiro preço, `ultimo` é o último
+  dia do mês anterior (`ultimo_e_do_mes_anterior: true`) — diga a data certa no boletim. As tabelas de meses
+  passados ficam em `dados/cccv/AAAA-MM.json`;
 - `robusta` e `arabica`: contrato contínuo (`continuo`) e vencimentos (`curva`) das bolsas;
 - `hoje_x_futuro.conilon` e `hoje_x_futuro.arabica_dura`: cada vencimento convertido para R$/saca no CCCV,
   com `vs_hoje_cccv_pct` (diferença em relação ao preço de hoje) e um `resumo`;
