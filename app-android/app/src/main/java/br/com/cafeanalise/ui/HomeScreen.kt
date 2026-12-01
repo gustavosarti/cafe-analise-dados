@@ -267,19 +267,23 @@ fun ExpectativaBloco(rotulo: String, tendencia: String, texto: String) {
 /** Cartão "Nova versão disponível": abre o download do APK no navegador para instalar por cima. */
 @Composable
 private fun UpdateCard(v: br.com.cafeanalise.data.AppVersion) {
-    val uri = androidx.compose.ui.platform.LocalUriHandler.current
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val estado = rememberUpdaterEstado()
+    val ocupado = estado is br.com.cafeanalise.update.Updater.Estado.Baixando || estado is br.com.cafeanalise.update.Updater.Estado.Instalando
     SectionCard {
         CardLabel("NOVA VERSÃO DISPONÍVEL", "v${v.name}")
         val itens = v.novidades + v.correcoes
         if (itens.isNotEmpty()) itens.take(3).forEach { Text("• $it", fontSize = 14.sp, color = TextMain) }
         else if (v.notas.isNotBlank()) Text(v.notas, fontSize = 14.sp, color = TextMain)
         androidx.compose.material3.Button(
-            onClick = { runCatching { uri.openUri(v.url) } },
+            onClick = { br.com.cafeanalise.update.Updater.iniciar(ctx, v.url) },
+            enabled = !ocupado,
             colors = androidx.compose.material3.ButtonDefaults.buttonColors(containerColor = Gold, contentColor = androidx.compose.ui.graphics.Color.Black),
             modifier = Modifier.fillMaxWidth().padding(top = 10.dp),
-        ) { Text("Baixar e instalar", fontWeight = FontWeight.Bold) }
-        Text(
-            "Abra o arquivo baixado e toque em Atualizar. Seus dados e configurações continuam.",
+        ) { Text("Atualizar agora", fontWeight = FontWeight.Bold) }
+        UpdateStatus(estado, v.url)
+        if (estado == br.com.cafeanalise.update.Updater.Estado.Parado) Text(
+            "Depois é só tocar em Atualizar na tela do Android. Seus dados e configurações continuam.",
             fontSize = 12.sp, color = Muted, modifier = Modifier.padding(top = 6.dp),
         )
     }

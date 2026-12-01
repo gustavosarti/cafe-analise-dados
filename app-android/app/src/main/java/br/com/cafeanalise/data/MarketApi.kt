@@ -250,7 +250,7 @@ object MarketApi {
 
     /** Última versão do app compilada pelo GitHub Actions. */
     fun versao(): AppVersion {
-        val o = JSONObject(get("https://raw.githubusercontent.com/gustavosarti/cafe-analise-dados/main/docs/versao.json"))
+        val o = JSONObject(get(br.com.cafeanalise.BuildConfig.VERSAO_URL))
         return AppVersion(
             code = o.getInt("versionCode"),
             name = o.optString("versionName"),

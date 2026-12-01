@@ -1,7 +1,8 @@
 {
   "novidades": [
-    "Tela inicial nova: cotação do CCCV (conilon, arábica rio e arábica dura) e das bolsas (robusta Londres, arábica Nova York e dólar) em quadros lado a lado, com a moeda e a variação do dia",
-    "Toque num café do CCCV para ver o preço de hoje, o do dia anterior, os últimos dias e a previsão futura"
+    "Atualizar ficou mais fácil: o app baixa a versão nova sozinho e só pede para tocar em Atualizar na tela do Android"
   ],
-  "correcoes": []
+  "correcoes": [
+    "Valores das cotações não ficam mais cortados nos quadros em celulares com letra grande"
+  ]
 }

@@ -45,6 +45,10 @@ jobs:
 
       - name: Número da versão
         run: |
+          # APK de teste procura versão nova no arquivo do ramo teste (para testar o atualizador)
+          if [ "${{ github.ref }}" = "refs/heads/teste" ]; then
+            echo "VERSAO_URL=https://raw.githubusercontent.com/gustavosarti/cafe-analise-dados/teste/docs/versao-teste.json" >> "$GITHUB_ENV"
+          fi
           echo "VERSION_CODE=$((100 + ${{ github.run_number }}))" >> "$GITHUB_ENV"
           echo "VERSION_NAME=1.$((100 + ${{ github.run_number }}))" >> "$GITHUB_ENV"
 
@@ -84,6 +88,33 @@ jobs:
             --title "TESTE Café Análise $VERSION_NAME" \
             --notes-file "$RUNNER_TEMP/notas.md" \
             --prerelease --latest=false
+
+      - name: Atualizar docs/versao-teste.json (ramo teste)
+        if: github.ref == 'refs/heads/teste'
+        run: |
+          python3 - <<'EOF'
+          import json, datetime, os
+          try:
+              nov = json.load(open("app-android/novidades.json", encoding="utf-8"))
+          except Exception:
+              nov = {}
+          v = os.environ["VERSION_NAME"]
+          json.dump({
+              "versionCode": int(os.environ["VERSION_CODE"]),
+              "versionName": v,
+              "data": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).isoformat(timespec="seconds"),
+              "apk_url": f"https://github.com/gustavosarti/cafe-analise-dados/releases/download/teste-v{v}/CafeAnalise.apk",
+              "notas": "Versão de teste",
+              "novidades": nov.get("novidades", []),
+              "correcoes": nov.get("correcoes", []),
+          }, open("docs/versao-teste.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+          EOF
+          git config user.name "gustavosarti"
+          git config user.email "72812365+gustavosarti@users.noreply.github.com"
+          git add docs/versao-teste.json
+          git commit -m "Teste $VERSION_NAME publicado"
+          git pull --rebase
+          git push
 
       - name: Publicar release
         if: github.ref == 'refs/heads/main'

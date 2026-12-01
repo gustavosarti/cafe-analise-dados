@@ -25,6 +25,10 @@ android {
         // O GitHub Actions passa VERSION_CODE/VERSION_NAME a cada compilação (sempre crescentes).
         versionCode = (System.getenv("VERSION_CODE") ?: "11").toInt()
         versionName = System.getenv("VERSION_NAME") ?: "1.11"
+        // Onde o app procura versão nova: main (oficial) ou o arquivo do ramo teste (APK de teste).
+        val versaoUrl = System.getenv("VERSAO_URL")
+            ?: "https://raw.githubusercontent.com/gustavosarti/cafe-analise-dados/main/docs/versao.json"
+        buildConfigField("String", "VERSAO_URL", "\"$versaoUrl\"")
     }
 
     signingConfigs {
