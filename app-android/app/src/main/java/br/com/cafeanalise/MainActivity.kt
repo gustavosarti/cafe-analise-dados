@@ -41,6 +41,7 @@ import kotlinx.coroutines.delay
 import androidx.lifecycle.viewmodel.compose.viewModel
 import br.com.cafeanalise.ui.AppIcons
 import br.com.cafeanalise.ui.Bg
+import br.com.cafeanalise.ui.UpdateDialog
 import br.com.cafeanalise.ui.BoletimScreen
 import br.com.cafeanalise.ui.CafeTheme
 import br.com.cafeanalise.ui.CalcScreen
@@ -88,6 +89,12 @@ fun App(vm: MainViewModel = viewModel()) {
     var showBoletim by rememberSaveable { mutableStateOf(false) }
     val boletim = state.boletim?.getOrNull()?.takeIf { it.disponivel }
     val overlay = showSettings || (showBoletim && boletim != null)
+
+    // Popup de atualização: aparece uma vez por abertura do app quando há versão nova.
+    var updateDispensada by rememberSaveable { mutableStateOf(0) }
+    state.novaVersao?.takeIf { it.code != updateDispensada }?.let { v ->
+        UpdateDialog(v) { updateDispensada = v.code }
+    }
 
     BackHandler(enabled = showSettings) { showSettings = false }
     BackHandler(enabled = !showSettings && showBoletim) { showBoletim = false }

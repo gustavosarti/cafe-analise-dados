@@ -92,7 +92,7 @@ fun CalcScreen(state: UiState, settings: Settings, onChange: (Settings) -> Unit)
 private fun CalcResults(state: UiState, settings: Settings, p: CccvProduct, c: CccvQuote, day: Int, price: Double) {
     val sacas = settings.sacas
     val total = price * sacas
-    val dateLabel = "$day de ${c.monthName.lowercase(BR)}"
+    val dateLabel = c.lastLabel
 
     // Referência da bolsa: diferencial atual CCCV − bolsa, em R$/saca.
     val m = p.market

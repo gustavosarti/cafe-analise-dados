@@ -51,6 +51,9 @@ fun HomeScreen(state: UiState, settings: Settings, onOpenBoletim: () -> Unit = {
             }
         }
 
+        // ---------------- Aviso de versão nova (build automático do GitHub)
+        state.novaVersao?.let { v -> item { UpdateCard(v) } }
+
         // ---------------- Resumo simples do conilon (para quem não acompanha bolsa)
         item { ConilonSummary(state, settings) }
 
@@ -157,7 +160,7 @@ private fun CccvCard(res: Result<CccvQuote>?, state: UiState, fx: FxRate?) {
     SectionCard {
         CardLabel(
             "ESPÍRITO SANTO · CCCV",
-            if (c != null && last != null) "${last.day} de ${c.monthName.lowercase(BR)}" else null,
+            if (c != null && last != null) c.lastLabel else null,
         )
         when {
             res == null -> Text("Carregando…", color = Muted, modifier = Modifier.padding(vertical = 8.dp))
@@ -182,7 +185,7 @@ private fun CccvCard(res: Result<CccvQuote>?, state: UiState, fx: FxRate?) {
                     c.avgRio?.let { "rio ${it.fmt(0)}" },
                     c.avgConilon?.let { "conilon ${it.fmt(0)}" },
                 )
-                if (avg.isNotEmpty()) {
+                if (avg.isNotEmpty() && c.days.isNotEmpty()) {
                     Text(
                         "Média de ${c.monthName.lowercase(BR)}: " + avg.joinToString(" · "),
                         fontSize = 12.sp, color = Muted, modifier = Modifier.padding(top = 8.dp),
@@ -221,7 +224,7 @@ private fun ConilonSummary(state: UiState, settings: Settings) {
     val price = last?.conilon
     val prev = c?.previous?.conilon
     SectionCard {
-        CardLabel("CONILON HOJE", last?.let { "CCCV · ${it.day} de ${c?.monthName?.lowercase(BR) ?: ""}" })
+        CardLabel("CONILON HOJE", last?.let { "CCCV · ${c?.lastLabel ?: ""}" })
         if (price == null) {
             Text(if (state.cccv == null) "Carregando…" else "Preço do conilon indisponível no momento.", color = Muted)
             return@SectionCard
@@ -305,5 +308,26 @@ fun ExpectativaBloco(rotulo: String, tendencia: String, texto: String) {
             if (word.isNotBlank()) Text("  $icon $word", fontSize = 14.sp, color = color, fontWeight = FontWeight.Bold)
         }
         Text(texto, fontSize = 14.sp, color = TextMain, modifier = Modifier.padding(top = 2.dp))
+    }
+}
+
+/** Cartão "Nova versão disponível": abre o download do APK no navegador para instalar por cima. */
+@Composable
+private fun UpdateCard(v: br.com.cafeanalise.data.AppVersion) {
+    val uri = androidx.compose.ui.platform.LocalUriHandler.current
+    SectionCard {
+        CardLabel("NOVA VERSÃO DISPONÍVEL", "v${v.name}")
+        val itens = v.novidades + v.correcoes
+        if (itens.isNotEmpty()) itens.take(3).forEach { Text("• $it", fontSize = 14.sp, color = TextMain) }
+        else if (v.notas.isNotBlank()) Text(v.notas, fontSize = 14.sp, color = TextMain)
+        androidx.compose.material3.Button(
+            onClick = { runCatching { uri.openUri(v.url) } },
+            colors = androidx.compose.material3.ButtonDefaults.buttonColors(containerColor = Gold, contentColor = androidx.compose.ui.graphics.Color.Black),
+            modifier = Modifier.fillMaxWidth().padding(top = 10.dp),
+        ) { Text("Baixar e instalar", fontWeight = FontWeight.Bold) }
+        Text(
+            "Abra o arquivo baixado e toque em Atualizar. Seus dados e configurações continuam.",
+            fontSize = 12.sp, color = Muted, modifier = Modifier.padding(top = 6.dp),
+        )
     }
 }

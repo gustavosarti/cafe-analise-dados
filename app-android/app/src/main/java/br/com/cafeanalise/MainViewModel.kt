@@ -3,6 +3,7 @@ package br.com.cafeanalise
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import br.com.cafeanalise.data.AppVersion
 import br.com.cafeanalise.data.Boletim
 import br.com.cafeanalise.data.CccvPoint
 import br.com.cafeanalise.data.CccvQuote
@@ -33,6 +34,8 @@ data class UiState(
     val boletim: Result<Boletim>? = null,
     /** Histórico do CCCV salvo pelo coletor (cresce um dia por vez). */
     val historico: List<CccvPoint> = emptyList(),
+    /** Versão nova disponível no GitHub (null = app atualizado ou sem informação). */
+    val novaVersao: AppVersion? = null,
     /** Curva de futuros do arábica (NY, US¢/lb). */
     val curve: List<CurvePoint> = emptyList(),
     /** Curva de futuros da robusta (Londres, US$/t). */
@@ -102,12 +105,14 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 val c = async(Dispatchers.IO) { runCatching { MarketApi.cccv() } }
                 val bol = async(Dispatchers.IO) { runCatching { MarketApi.boletim() } }
                 val hist = async(Dispatchers.IO) { runCatching { MarketApi.historico() }.getOrDefault(emptyList()) }
+                val ver = async(Dispatchers.IO) { runCatching { MarketApi.versao() }.getOrNull() }
                 val arabica = a.await()
                 val robusta = r.await()
                 val fx = f.await()
                 val cccv = c.await()
                 val boletim = bol.await()
                 val historico = hist.await()
+                val versao = ver.await()
                 _state.update {
                     it.copy(
                         loading = false,
@@ -118,6 +123,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                         // Se falhar, mantém o boletim anterior.
                         boletim = if (boletim.isSuccess || it.boletim == null) boletim else it.boletim,
                         historico = historico.ifEmpty { it.historico },
+                        novaVersao = versao?.takeIf { v -> v.code > BuildConfig.VERSION_CODE } ?: it.novaVersao,
                         updatedAt = LocalDateTime.now(),
                     )
                 }

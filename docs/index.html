@@ -185,7 +185,7 @@
         se o mercado espera o preço subir ou cair. Sem jargão de bolsa.
       </p>
       <div class="cta">
-        <a class="btn btn-gold" href="download/CafeAnalise.apk" download>
+        <a class="btn btn-gold js-apk" href="download/CafeAnalise.apk">
           <svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zm7-18l-5.5 5.5 1.41 1.41L11 5.83V16h2V5.83l3.09 3.08 1.41-1.41L12 2z" transform="rotate(180 12 11)"/></svg>
           Baixar para Android
         </a>
@@ -194,7 +194,7 @@
           Código no GitHub
         </a>
       </div>
-      <p class="small">Versão <span id="versao">1.0 (v10)</span> · Android 7.0 ou superior · ~9 MB · Gratuito, sem anúncios e sem cadastro</p>
+      <p class="small">Versão <span id="versao">1.11</span> · Android 7.0 ou superior · ~9 MB · Gratuito, sem anúncios e sem cadastro</p>
       <div class="live" id="live" hidden>
         <span class="small">Conilon no CCCV</span>
         <b id="live-price">—</b>
@@ -347,7 +347,7 @@
       <div>
         <h2>Baixe e instale</h2>
         <p style="color:#D9D2C8;margin-top:0">O app ainda não está na Play Store: a instalação é pelo arquivo APK, direto no celular.</p>
-        <a class="btn btn-gold" href="download/CafeAnalise.apk" download>
+        <a class="btn btn-gold js-apk" href="download/CafeAnalise.apk">
           <svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>
           Baixar CafeAnalise.apk
         </a>
@@ -452,6 +452,13 @@
       t += "<tr><td>" + p.l + "</td><td>" + brl(p.v).replace("R$ ", "") + "</td><td class='" + cls + "'>" + (dif >= 0 ? "+" : "−") + Math.abs(dif).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " (" + pct(p.p) + ")</td></tr>";
     });
     $("fut-table").innerHTML = t;
+  }).catch(function () {});
+
+  // Versão mais recente publicada pelo build automático (docs/versao.json)
+  fetch(RAW + "docs/versao.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (v) {
+    if (!v || !v.apk_url) return;
+    Array.prototype.forEach.call(document.querySelectorAll(".js-apk"), function (a) { a.href = v.apk_url; });
+    $("versao").textContent = v.versionName;
   }).catch(function () {});
 
   fetch(RAW + "boletim/boletim.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (b) {

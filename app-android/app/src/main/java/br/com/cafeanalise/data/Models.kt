@@ -78,9 +78,18 @@ data class CccvQuote(
     val avgDura: Double?,
     val avgRio: Double?,
     val avgConilon: Double?,
+    /** Mês anterior (salvo pelo coletor), usado na virada do mês, quando a tabela nova ainda está vazia. */
+    val prevMonthName: String = "",
+    val prevYear: Int? = null,
+    val prevDays: List<CccvDay> = emptyList(),
 ) {
-    val last: CccvDay? get() = days.lastOrNull()
-    val previous: CccvDay? get() = days.getOrNull(days.size - 2)
+    private val all: List<CccvDay> get() = prevDays + days
+    val last: CccvDay? get() = all.lastOrNull()
+    val previous: CccvDay? get() = all.getOrNull(all.size - 2)
+    /** Nome do mês do último preço ("novembro" enquanto dezembro ainda não tem preço). */
+    val lastMonthName: String get() = if (days.isNotEmpty()) monthName else prevMonthName
+    /** Ex.: "30 de novembro". */
+    val lastLabel: String get() = last?.let { "${it.day} de ${lastMonthName.lowercase()}" } ?: ""
 }
 
 /** Produtos cotados pelo CCCV e a bolsa de referência de cada um. */
@@ -174,6 +183,16 @@ fun cccvSerie(historico: List<CccvPoint>, mes: CccvQuote?): List<CccvPoint> {
     historico.forEach { map[it.date] = it }
     val m = mes?.let { mesNumero(it.monthName) }
     val y = mes?.year
+    // Mês anterior (virada do mês)
+    val pm = mes?.let { mesNumero(it.prevMonthName) }
+    val py = mes?.prevYear
+    if (mes != null && pm != null && py != null) {
+        mes.prevDays.forEach { d ->
+            runCatching { java.time.LocalDate.of(py, pm, d.day) }.getOrNull()?.let { date ->
+                map[date] = CccvPoint(date, d.dura, d.rio, d.conilon)
+            }
+        }
+    }
     if (mes != null && m != null && y != null) {
         mes.days.forEach { d ->
             runCatching { java.time.LocalDate.of(y, m, d.day) }.getOrNull()?.let { date ->
@@ -183,3 +202,14 @@ fun cccvSerie(historico: List<CccvPoint>, mes: CccvQuote?): List<CccvPoint> {
     }
     return map.values.toList()
 }
+
+/** Versão publicada pelo build automático do GitHub (docs/versao.json). */
+data class AppVersion(
+    val code: Int,
+    val name: String,
+    val url: String,
+    val notas: String,
+    val data: String,
+    val novidades: List<String> = emptyList(),
+    val correcoes: List<String> = emptyList(),
+)

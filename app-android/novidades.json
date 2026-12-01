@@ -1,0 +1,9 @@
+{
+  "novidades": [
+    "Atualização automática: o app avisa quando sai versão nova e mostra o que mudou",
+    "Botão para baixar e instalar a versão nova direto do celular"
+  ],
+  "correcoes": [
+    "Cotação do CCCV na virada do mês: no dia 1º, enquanto o CCCV não publica o preço do mês novo, o app mostra o último preço do mês anterior em vez de dar erro"
+  ]
+}

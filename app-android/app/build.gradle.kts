@@ -1,8 +1,18 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
 }
+
+// Chave de assinatura fixa: no GitHub Actions vem das variáveis de ambiente (secrets);
+// no computador, de keystore.properties na raiz do projeto (fora do Git).
+val keystoreProps = Properties().apply {
+    val f = rootProject.file("keystore.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+}
+val releaseStoreFile: String? = System.getenv("KEYSTORE_FILE") ?: keystoreProps.getProperty("storeFile")
 
 android {
     namespace = "br.com.cafeanalise"
@@ -12,16 +22,30 @@ android {
         applicationId = "br.com.cafeanalise"
         minSdk = 24
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        // O GitHub Actions passa VERSION_CODE/VERSION_NAME a cada compilação (sempre crescentes).
+        versionCode = (System.getenv("VERSION_CODE") ?: "11").toInt()
+        versionName = System.getenv("VERSION_NAME") ?: "1.11"
+    }
+
+    signingConfigs {
+        create("release") {
+            if (releaseStoreFile != null) {
+                storeFile = rootProject.file(releaseStoreFile)
+                storePassword = System.getenv("KEYSTORE_PASSWORD") ?: keystoreProps.getProperty("storePassword")
+                keyAlias = System.getenv("KEY_ALIAS") ?: keystoreProps.getProperty("keyAlias") ?: "cafeanalise"
+                keyPassword = System.getenv("KEY_PASSWORD") ?: System.getenv("KEYSTORE_PASSWORD")
+                    ?: keystoreProps.getProperty("keyPassword")
+            }
+        }
     }
 
     buildTypes {
         release {
             isMinifyEnabled = false
-            // Assinado com a chave de debug para facilitar a instalação direta no celular.
-            // Para publicar na Play Store, crie sua própria chave de assinatura.
-            signingConfig = signingConfigs.getByName("debug")
+            // Com a chave fixa (GitHub ou keystore.properties) as atualizações instalam por cima.
+            // Sem ela, cai na chave de debug só para testes locais.
+            signingConfig = if (releaseStoreFile != null) signingConfigs.getByName("release")
+            else signingConfigs.getByName("debug")
         }
     }
 
@@ -34,6 +58,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 }
 

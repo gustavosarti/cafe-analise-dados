@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+keystore.properties
+*.jks
+*.keystore
+local.properties

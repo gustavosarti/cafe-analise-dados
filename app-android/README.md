@@ -29,6 +29,19 @@ usando o dólar do dia. Conversões: 1 saca = 60 kg = 132,277 lb; robusta US$/t 
 - **AwesomeAPI** — dólar comercial
 - **Boletim diário** — `boletim/boletim.json` deste repositório
 
+## Atualização automática
+
+Cada mudança na pasta `app-android/` dispara o workflow **Compilar e publicar o app**
+(`.github/workflows/app.yml`), que:
+
+1. compila o APK assinado com a chave fixa (secrets `KEYSTORE_BASE64` e `KEYSTORE_PASSWORD`);
+2. publica uma **Release** (`v1.NNN`) com o `CafeAnalise.apk` e as notas de `novidades.json`;
+3. atualiza `docs/versao.json`.
+
+O app consulta `docs/versao.json` e, quando há versão maior que a instalada, mostra uma janela com as
+novidades e correções e o botão **Atualizar agora** (baixa o APK para instalar por cima).
+Antes de cada mudança, atualize `novidades.json` com o que mudou.
+
 ## Como compilar
 
 Abra esta pasta (`app-android`) no Android Studio e use **Build › Generate APKs** (ou *Assemble*).

@@ -201,8 +201,28 @@ object MarketApi {
         }
         // Considera só dias com algum preço (feriados vêm com "-").
         val valid = days.filter { it.dura != null || it.rio != null || it.conilon != null }.sortedBy { it.day }
-        if (valid.isEmpty()) throw IOException("tabela de cotação não encontrada")
-        return CccvQuote(monthName, year, valid, avg?.getOrNull(0), avg?.getOrNull(1), avg?.getOrNull(2))
+        // Na virada do mês a tabela nova vem vazia: busca o mês anterior salvo pelo coletor no GitHub.
+        var prevName = ""
+        var prevYear: Int? = null
+        var prevDays = emptyList<CccvDay>()
+        val m = mesNumero(monthName)
+        if (valid.size < 2 && m != null && year != null) {
+            val ym = YearMonth.of(year, m).minusMonths(1)
+            runCatching {
+                val o = JSONObject(get("https://raw.githubusercontent.com/gustavosarti/cafe-analise-dados/main/dados/cccv/" +
+                    "%d-%02d.json".format(ym.year, ym.monthValue)))
+                val arr = o.getJSONArray("dias")
+                fun JSONObject.n(k: String) = if (isNull(k)) null else optDouble(k).takeIf { !it.isNaN() }
+                prevDays = (0 until arr.length()).map { i ->
+                    val d = arr.getJSONObject(i)
+                    CccvDay(d.getInt("dia"), d.n("dura"), d.n("rio"), d.n("conilon"))
+                }.filter { it.dura != null || it.rio != null || it.conilon != null }.sortedBy { it.day }
+                prevName = o.optString("mes")
+                prevYear = o.optInt("ano")
+            }
+        }
+        if (valid.isEmpty() && prevDays.isEmpty()) throw IOException("tabela de cotação não encontrada")
+        return CccvQuote(monthName, year, valid, avg?.getOrNull(0), avg?.getOrNull(1), avg?.getOrNull(2), prevName, prevYear, prevDays)
     }
 
     /**
@@ -226,6 +246,22 @@ object MarketApi {
             fun d(i: Int) = c.getOrNull(i)?.toDoubleOrNull()
             CccvPoint(date, d(iDura), d(iRio), d(iCon))
         }
+    }
+
+    /** Última versão do app compilada pelo GitHub Actions. */
+    fun versao(): AppVersion {
+        val o = JSONObject(get("https://raw.githubusercontent.com/gustavosarti/cafe-analise-dados/main/docs/versao.json"))
+        return AppVersion(
+            code = o.getInt("versionCode"),
+            name = o.optString("versionName"),
+            url = o.optString("apk_url").ifBlank {
+                "https://github.com/gustavosarti/cafe-analise-dados/releases/latest/download/CafeAnalise.apk"
+            },
+            notas = o.optString("notas"),
+            data = o.optString("data"),
+            novidades = o.optJSONArray("novidades")?.let { a -> (0 until a.length()).map { a.optString(it) } }.orEmpty().filter { it.isNotBlank() },
+            correcoes = o.optJSONArray("correcoes")?.let { a -> (0 until a.length()).map { a.optString(it) } }.orEmpty().filter { it.isNotBlank() },
+        )
     }
 
     /** Boletim diário publicado pelo agente no GitHub. */
