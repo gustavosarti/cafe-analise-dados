@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T17:15:41-03:00",
+  "gerado_em": "2026-12-08T18:18:33-03:00",
   "cccv": {
     "mes": "dezembro",
     "ano": 2026,
@@ -66,9 +66,9 @@
     }
   },
   "dolar": {
-    "cotacao": 5.7188,
-    "var_dia_pct": 0.5609382967873581,
-    "var_mes_pct": 3.8875163493678158,
+    "cotacao": 5.7131,
+    "var_dia_pct": 0.4607079428159494,
+    "var_mes_pct": 3.7839703531463353,
     "fonte": "TradingView"
   },
   "robusta": {
@@ -295,17 +295,17 @@
     "indice_dolar": {
       "simbolo": "TVC:DXY",
       "nome": "Índice do dólar (DXY)",
-      "preco": 104.722,
-      "var_dia_pct": 0.044900883687601666,
-      "var_semana_pct": 0.313233392403849,
-      "var_mes_pct": 3.1804835753837613,
-      "var_3m_pct": 5.985345316168718,
-      "var_ano_pct": 5.815069669687872,
+      "preco": 104.744,
+      "var_dia_pct": 0.06591831860520908,
+      "var_semana_pct": 0.3343071986206272,
+      "var_mes_pct": 3.2021597335803103,
+      "var_3m_pct": 6.007610719779767,
+      "var_ano_pct": 5.837299301787465,
       "max_52s": 105.308,
       "min_52s": 95.551,
-      "sma50": 102.80712,
-      "sma200": 100.473095,
-      "rsi": 66.62856924959424,
+      "sma50": 102.80756,
+      "sma200": 100.473205,
+      "rsi": 66.85135142813854,
       "sinal_tecnico": 0.5292207792207793,
       "fonte": "TradingView",
       "unidade": "pontos"
@@ -328,46 +328,46 @@
           "vencimento": "Mai/27",
           "preco_bolsa": 2701,
           "vs_hoje_bolsa_pct": -0.59,
-          "cccv_estimado": 794.51,
+          "cccv_estimado": 794.52,
           "vs_hoje_cccv_pct": -0.69
         },
         {
           "vencimento": "Jul/27",
           "preco_bolsa": 2686,
           "vs_hoje_bolsa_pct": -1.14,
-          "cccv_estimado": 789.36,
+          "cccv_estimado": 789.37,
           "vs_hoje_cccv_pct": -1.33
         },
         {
           "vencimento": "Set/27",
           "preco_bolsa": 2674,
           "vs_hoje_bolsa_pct": -1.58,
-          "cccv_estimado": 785.25,
+          "cccv_estimado": 785.26,
           "vs_hoje_cccv_pct": -1.84
         },
         {
           "vencimento": "Nov/27",
           "preco_bolsa": 2660,
           "vs_hoje_bolsa_pct": -2.1,
-          "cccv_estimado": 780.44,
+          "cccv_estimado": 780.46,
           "vs_hoje_cccv_pct": -2.44
         },
         {
           "vencimento": "Jan/28",
           "preco_bolsa": 2651,
           "vs_hoje_bolsa_pct": -2.43,
-          "cccv_estimado": 777.35,
+          "cccv_estimado": 777.38,
           "vs_hoje_cccv_pct": -2.83
         },
         {
           "vencimento": "Mar/28",
           "preco_bolsa": 2647,
           "vs_hoje_bolsa_pct": -2.58,
-          "cccv_estimado": 775.98,
+          "cccv_estimado": 776.0,
           "vs_hoje_cccv_pct": -3.0
         }
       ],
-      "diferencial_cccv_rs_saca": -132.28,
+      "diferencial_cccv_rs_saca": -131.35,
       "contrato_referencia": "Jan/27",
       "resumo": {
         "acima_de_hoje": 1,
@@ -386,45 +386,45 @@
           "vencimento": "Mai/27",
           "preco_bolsa": 263.8,
           "vs_hoje_bolsa_pct": -2.28,
-          "cccv_estimado": 1446.48,
-          "vs_hoje_cccv_pct": -3.12
+          "cccv_estimado": 1446.52,
+          "vs_hoje_cccv_pct": -3.11
         },
         {
           "vencimento": "Jul/27",
           "preco_bolsa": 259.05,
           "vs_hoje_bolsa_pct": -4.04,
-          "cccv_estimado": 1410.55,
+          "cccv_estimado": 1410.63,
           "vs_hoje_cccv_pct": -5.52
         },
         {
           "vencimento": "Set/27",
           "preco_bolsa": 254.4,
           "vs_hoje_bolsa_pct": -5.76,
-          "cccv_estimado": 1375.37,
-          "vs_hoje_cccv_pct": -7.88
+          "cccv_estimado": 1375.49,
+          "vs_hoje_cccv_pct": -7.87
         },
         {
           "vencimento": "Dez/27",
           "preco_bolsa": 249.7,
           "vs_hoje_bolsa_pct": -7.5,
-          "cccv_estimado": 1339.82,
-          "vs_hoje_cccv_pct": -10.26
+          "cccv_estimado": 1339.97,
+          "vs_hoje_cccv_pct": -10.25
         },
         {
           "vencimento": "Mar/28",
           "preco_bolsa": 245.4,
           "vs_hoje_bolsa_pct": -9.09,
-          "cccv_estimado": 1307.29,
-          "vs_hoje_cccv_pct": -12.44
+          "cccv_estimado": 1307.47,
+          "vs_hoje_cccv_pct": -12.43
         }
       ],
-      "diferencial_cccv_rs_saca": -549.08,
+      "diferencial_cccv_rs_saca": -547.04,
       "contrato_referencia": "Mar/27",
       "resumo": {
         "acima_de_hoje": 0,
         "abaixo_de_hoje": 5,
-        "maior_pct": -3.12,
-        "menor_pct": -12.44,
+        "maior_pct": -3.11,
+        "menor_pct": -12.43,
         "leitura": "queda"
       }
     }
