@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T19:45:27-03:00",
+  "gerado_em": "2026-12-08T01:35:18-03:00",
   "cccv": {
     "mes": "dezembro",
     "ano": 2026,
@@ -60,9 +60,9 @@
     }
   },
   "dolar": {
-    "cotacao": 5.6872,
-    "var_dia_pct": 0.005275281787972165,
-    "var_mes_pct": 3.3134718790873317,
+    "cotacao": 5.6825,
+    "var_dia_pct": -0.07737079955686782,
+    "var_mes_pct": 3.22809184711524,
     "fonte": "TradingView"
   },
   "robusta": {
@@ -142,18 +142,18 @@
     "continuo": {
       "simbolo": "ICEUS:KC1!",
       "nome": "Coffee C Futures",
-      "preco": 267.8,
-      "var_dia_pct": -0.05598059339428149,
-      "var_semana_pct": -2.8125567047722737,
-      "var_mes_pct": -3.6690647482014347,
-      "var_3m_pct": -9.465855307640297,
-      "var_ano_pct": -28.908946110963626,
+      "preco": 269.4,
+      "var_dia_pct": 0.5411457361447989,
+      "var_semana_pct": -2.231899836690268,
+      "var_mes_pct": -3.0935251798561234,
+      "var_3m_pct": -8.924949290060864,
+      "var_ano_pct": -28.484204937616145,
       "max_52s": 383.85,
       "min_52s": 242.7,
-      "sma50": 284.545,
-      "sma200": 291.83525000000003,
-      "rsi": 43.96801277586637,
-      "sinal_tecnico": -0.4212121212121212,
+      "sma50": 284.577,
+      "sma200": 291.84325,
+      "rsi": 45.3531004258821,
+      "sinal_tecnico": -0.28787878787878785,
       "fonte": "TradingView"
     },
     "curva": [
@@ -161,37 +161,37 @@
         "vencimento": "Mar/27",
         "ano": 2027,
         "mes": 3,
-        "preco": 267.8
+        "preco": 269.4
       },
       {
         "vencimento": "Mai/27",
         "ano": 2027,
         "mes": 5,
-        "preco": 261.6
+        "preco": 263.2
       },
       {
         "vencimento": "Jul/27",
         "ano": 2027,
         "mes": 7,
-        "preco": 256.6
+        "preco": 258.05
       },
       {
         "vencimento": "Set/27",
         "ano": 2027,
         "mes": 9,
-        "preco": 252.05
+        "preco": 253.35
       },
       {
         "vencimento": "Dez/27",
         "ano": 2027,
         "mes": 12,
-        "preco": 248.1
+        "preco": 248.25
       },
       {
         "vencimento": "Mar/28",
         "ano": 2028,
         "mes": 3,
-        "preco": 243.5
+        "preco": 244
       }
     ]
   },
@@ -199,17 +199,17 @@
     "acucar": {
       "simbolo": "ICEUS:SB1!",
       "nome": "Açúcar (NY)",
-      "preco": 17.6,
-      "var_dia_pct": -2.654867256637151,
-      "var_semana_pct": -6.63129973474801,
-      "var_mes_pct": -5.32544378698224,
-      "var_3m_pct": -3.1370390753990107,
-      "var_ano_pct": 18.27956989247312,
+      "preco": 17.62,
+      "var_dia_pct": -2.5442477876106047,
+      "var_semana_pct": -6.525198938992045,
+      "var_mes_pct": -5.217859064012904,
+      "var_3m_pct": -3.0269675288937847,
+      "var_ano_pct": 18.413978494623656,
       "max_52s": 21.29,
       "min_52s": 13.22,
-      "sma50": 19.0516,
-      "sma200": 16.1785,
-      "rsi": 40.02937883372971,
+      "sma50": 19.052,
+      "sma200": 16.1786,
+      "rsi": 40.23477524650298,
       "sinal_tecnico": -0.3333333333333333,
       "fonte": "TradingView",
       "unidade": "US¢/lb"
@@ -217,90 +217,90 @@
     "cacau": {
       "simbolo": "ICEUS:CC1!",
       "nome": "Cacau (NY)",
-      "preco": 5567,
-      "var_dia_pct": 1.773308957952468,
-      "var_semana_pct": 1.4764855997083486,
-      "var_mes_pct": 7.450299170044393,
-      "var_3m_pct": -9.02108187612355,
-      "var_ano_pct": 1.1262488646684832,
+      "preco": 5534,
+      "var_dia_pct": 1.170018281535649,
+      "var_semana_pct": 0.8749544294567991,
+      "var_mes_pct": 6.8133564948851575,
+      "var_3m_pct": -9.560385683935284,
+      "var_ano_pct": 0.5267938237965486,
       "max_52s": 6821,
       "min_52s": 2846,
-      "sma50": 5446.52,
-      "sma200": 4769.975,
-      "rsi": 57.24081771469213,
-      "sinal_tecnico": 0.5818181818181818,
+      "sma50": 5445.86,
+      "sma200": 4769.81,
+      "rsi": 56.27115758303715,
+      "sinal_tecnico": 0.4454545454545455,
       "fonte": "TradingView",
       "unidade": "US$/t"
     },
     "milho": {
       "simbolo": "CBOT:ZC1!",
       "nome": "Milho (Chicago)",
-      "preco": 458.25,
-      "var_dia_pct": -0.43454644215100485,
-      "var_semana_pct": -0.8116883116883117,
-      "var_mes_pct": 4.088586030664395,
-      "var_3m_pct": -15.020862308762169,
-      "var_ano_pct": 2.689075630252101,
+      "preco": 458.5,
+      "var_dia_pct": 0.05455537370430987,
+      "var_semana_pct": 0.5482456140350878,
+      "var_mes_pct": 4.145371947756956,
+      "var_3m_pct": -13.896713615023474,
+      "var_ano_pct": 3.0916245081506464,
       "max_52s": 549.75,
       "min_52s": 403.75,
-      "sma50": 463.21,
-      "sma200": 461.925,
-      "rsi": 54.188996428448824,
-      "sinal_tecnico": 0,
+      "sma50": 461.92,
+      "sma200": 462.08,
+      "rsi": 54.40711532685157,
+      "sinal_tecnico": 0.045454545454545456,
       "fonte": "TradingView",
       "unidade": "US¢/bushel"
     },
     "soja": {
       "simbolo": "CBOT:ZS1!",
       "nome": "Soja (Chicago)",
-      "preco": 1254.75,
-      "var_dia_pct": -0.25834658187599363,
-      "var_semana_pct": -0.8690499703732965,
-      "var_mes_pct": 5.529857022708158,
-      "var_3m_pct": -4.599885953240829,
-      "var_ano_pct": 12.106321197230288,
+      "preco": 1258.5,
+      "var_dia_pct": 0.2988643156007173,
+      "var_semana_pct": -0.19825535289452814,
+      "var_mes_pct": 5.84524810765349,
+      "var_3m_pct": -4.4419134396355355,
+      "var_ano_pct": 13.891402714932127,
       "max_52s": 1335.25,
       "min_52s": 1037.75,
-      "sma50": 1251.325,
-      "sma200": 1212.60375,
-      "rsi": 54.19426760144455,
-      "sinal_tecnico": 0.3333333333333333,
+      "sma50": 1250.73,
+      "sma200": 1213.1475,
+      "rsi": 55.69462078214499,
+      "sinal_tecnico": 0.4666666666666667,
       "fonte": "TradingView",
       "unidade": "US¢/bushel"
     },
     "petroleo_brent": {
       "simbolo": "ICEEUR:BRN1!",
       "nome": "Petróleo Brent",
-      "preco": 89.89,
-      "var_dia_pct": -1.8989413947397085,
-      "var_semana_pct": -0.8055616861619995,
-      "var_mes_pct": -9.082633761505011,
-      "var_3m_pct": -7.539600905163544,
-      "var_ano_pct": 42.09611128675309,
+      "preco": 89.6,
+      "var_dia_pct": -0.3226165313160599,
+      "var_semana_pct": -1.2236798588909708,
+      "var_mes_pct": -9.375948214827561,
+      "var_3m_pct": -9.940697557543473,
+      "var_ano_pct": 40.54901960784313,
       "max_52s": 119.5,
       "min_52s": 58.72,
-      "sma50": 99.8516,
-      "sma200": 95.3757,
-      "rsi": 39.95666066831816,
-      "sinal_tecnico": -0.37575757575757573,
+      "sma50": 99.72040000000001,
+      "sma200": 95.435,
+      "rsi": 39.48077534875472,
+      "sinal_tecnico": -0.4212121212121212,
       "fonte": "TradingView",
       "unidade": "US$/barril"
     },
     "indice_dolar": {
       "simbolo": "TVC:DXY",
       "nome": "Índice do dólar (DXY)",
-      "preco": 104.672,
-      "var_dia_pct": -0.26013626185144234,
-      "var_semana_pct": 0.6122939395395784,
-      "var_mes_pct": 3.1312195794825284,
-      "var_3m_pct": 5.888660711576006,
-      "var_ano_pct": 5.764547778552444,
+      "preco": 104.728,
+      "var_dia_pct": 0.050632911392402453,
+      "var_semana_pct": 0.3189807940993327,
+      "var_mes_pct": 3.1863952548919094,
+      "var_3m_pct": 5.9914176989717305,
+      "var_ano_pct": 5.821132296624123,
       "max_52s": 105.308,
       "min_52s": 95.551,
-      "sma50": 102.74014,
-      "sma200": 100.444825,
-      "rsi": 66.08538939649351,
-      "sinal_tecnico": 0.39285714285714285,
+      "sma50": 102.80724000000001,
+      "sma200": 100.473125,
+      "rsi": 66.68962445793966,
+      "sinal_tecnico": 0.5292207792207793,
       "fonte": "TradingView",
       "unidade": "pontos"
     }
@@ -322,103 +322,103 @@
           "vencimento": "Mai/27",
           "preco_bolsa": 2755,
           "vs_hoje_bolsa_pct": -1.08,
-          "cccv_estimado": 795.76,
+          "cccv_estimado": 795.77,
           "vs_hoje_cccv_pct": -1.27
         },
         {
           "vencimento": "Jul/27",
           "preco_bolsa": 2741,
           "vs_hoje_bolsa_pct": -1.58,
-          "cccv_estimado": 790.99,
+          "cccv_estimado": 791.0,
           "vs_hoje_cccv_pct": -1.86
         },
         {
           "vencimento": "Set/27",
           "preco_bolsa": 2728,
           "vs_hoje_bolsa_pct": -2.05,
-          "cccv_estimado": 786.55,
+          "cccv_estimado": 786.57,
           "vs_hoje_cccv_pct": -2.41
         },
         {
           "vencimento": "Nov/27",
           "preco_bolsa": 2712,
           "vs_hoje_bolsa_pct": -2.62,
-          "cccv_estimado": 781.09,
+          "cccv_estimado": 781.11,
           "vs_hoje_cccv_pct": -3.09
         },
         {
           "vencimento": "Jan/28",
           "preco_bolsa": 2702,
           "vs_hoje_bolsa_pct": -2.98,
-          "cccv_estimado": 777.68,
+          "cccv_estimado": 777.7,
           "vs_hoje_cccv_pct": -3.51
         },
         {
           "vencimento": "Mar/28",
           "preco_bolsa": 2697,
           "vs_hoje_bolsa_pct": -3.16,
-          "cccv_estimado": 775.97,
-          "vs_hoje_cccv_pct": -3.73
+          "cccv_estimado": 776.0,
+          "vs_hoje_cccv_pct": -3.72
         }
       ],
-      "diferencial_cccv_rs_saca": -144.33,
+      "diferencial_cccv_rs_saca": -143.55,
       "contrato_referencia": "Jan/27",
       "resumo": {
         "acima_de_hoje": 0,
         "abaixo_de_hoje": 7,
         "maior_pct": -0.34,
-        "menor_pct": -3.73,
+        "menor_pct": -3.72,
         "leitura": "queda"
       }
     },
     "arabica_dura": {
-      "hoje_bolsa": 267.8,
+      "hoje_bolsa": 269.4,
       "unidade_bolsa": "US¢/lb",
       "hoje_cccv": 1490.0,
       "vencimentos": [
         {
           "vencimento": "Mai/27",
-          "preco_bolsa": 261.6,
-          "vs_hoje_bolsa_pct": -2.32,
-          "cccv_estimado": 1443.36,
+          "preco_bolsa": 263.2,
+          "vs_hoje_bolsa_pct": -2.3,
+          "cccv_estimado": 1443.4,
           "vs_hoje_cccv_pct": -3.13
         },
         {
           "vencimento": "Jul/27",
-          "preco_bolsa": 256.6,
-          "vs_hoje_bolsa_pct": -4.18,
-          "cccv_estimado": 1405.74,
-          "vs_hoje_cccv_pct": -5.65
+          "preco_bolsa": 258.05,
+          "vs_hoje_bolsa_pct": -4.21,
+          "cccv_estimado": 1404.69,
+          "vs_hoje_cccv_pct": -5.73
         },
         {
           "vencimento": "Set/27",
-          "preco_bolsa": 252.05,
-          "vs_hoje_bolsa_pct": -5.88,
-          "cccv_estimado": 1371.51,
-          "vs_hoje_cccv_pct": -7.95
+          "preco_bolsa": 253.35,
+          "vs_hoje_bolsa_pct": -5.96,
+          "cccv_estimado": 1369.36,
+          "vs_hoje_cccv_pct": -8.1
         },
         {
           "vencimento": "Dez/27",
-          "preco_bolsa": 248.1,
-          "vs_hoje_bolsa_pct": -7.36,
-          "cccv_estimado": 1341.8,
-          "vs_hoje_cccv_pct": -9.95
+          "preco_bolsa": 248.25,
+          "vs_hoje_bolsa_pct": -7.85,
+          "cccv_estimado": 1331.02,
+          "vs_hoje_cccv_pct": -10.67
         },
         {
           "vencimento": "Mar/28",
-          "preco_bolsa": 243.5,
-          "vs_hoje_bolsa_pct": -9.07,
-          "cccv_estimado": 1307.19,
-          "vs_hoje_cccv_pct": -12.27
+          "preco_bolsa": 244,
+          "vs_hoje_bolsa_pct": -9.43,
+          "cccv_estimado": 1299.08,
+          "vs_hoje_cccv_pct": -12.81
         }
       ],
-      "diferencial_cccv_rs_saca": -524.62,
+      "diferencial_cccv_rs_saca": -534.98,
       "contrato_referencia": "Mar/27",
       "resumo": {
         "acima_de_hoje": 0,
         "abaixo_de_hoje": 5,
         "maior_pct": -3.13,
-        "menor_pct": -12.27,
+        "menor_pct": -12.81,
         "leitura": "queda"
       }
     }
