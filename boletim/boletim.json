@@ -1,52 +1,52 @@
 {
-  "data": "2026-12-10",
-  "gerado_em": "2026-12-10T17:25:00-03:00",
-  "titulo": "Fechamento: conilon cai a R$ 790 com Londres perto da mínima do ano",
-  "resumo": "Hoje (10/12) o conilon fechou a R$ 790,00 no CCCV, R$ 6,00 abaixo de ontem (-0,8%). A bolsa paga menos que hoje para os próximos meses: R$ 773 para julho (-R$ 17) e R$ 761 para março de 2028, pela oferta grande do Vietnã.",
+  "data": "2026-12-11",
+  "gerado_em": "2026-12-11T06:50:00-03:00",
+  "titulo": "Conilon a R$ 790 e Londres perto da mínima com safras recordes à vista",
+  "resumo": "O conilon fechou ontem (10/12) a R$ 790,00 no CCCV, R$ 6,00 abaixo do dia anterior (-0,8%). A bolsa paga menos que hoje para os próximos meses, de R$ 787 em março a R$ 761 em março de 2028, porque o mundo espera safras recordes no Vietnã e no Brasil.",
   "expectativa": {
     "mundo": {
       "tendencia": "queda",
-      "texto": "Londres caiu mais 1% hoje (US$ 2.752/t), perto da mínima de 12 meses (US$ 2.666), e todos os vencimentos seguintes estão abaixo de hoje. A colheita e as exportações fortes do Vietnã e os fundos apostando na queda mantêm o mercado mundial pressionado."
+      "texto": "Londres fechou ontem a US$ 2.752/t (-1%), perto da mínima de 12 meses (US$ 2.666), e todos os vencimentos seguintes estão abaixo de hoje. O USDA prevê safra recorde no Vietnã (33,2 milhões de sacas) e no mundo, o que mantém o mercado pressionado; os fundos apostando na queda podem causar repiques rápidos."
     },
     "espirito_santo": {
       "tendencia": "estavel",
-      "texto": "No CCCV o conilon vem caindo devagar (de R$ 832 no dia 3 para R$ 790 hoje), e o dólar alto ajuda a frear a queda. A quebra de safra estimada no ES e o calor com menos chuva em dezembro no norte capixaba podem dar algum suporte, mas não seguraram o preço até agora."
+      "texto": "No CCCV o conilon vem descendo devagar (de R$ 832 no dia 3 para R$ 790 ontem), e o dólar perto de R$ 5,78 ajuda a frear a queda. O calor e a chuva irregular previstos com o El Niño no norte capixaba podem dar algum apoio, mas a previsão de safra brasileira grande em 2027 pesa contra."
     }
   },
   "conilon": {
     "preco_hoje": 790.0,
-    "variacao_dia": "caiu R$ 6,00 (-0,8%) em relação a ontem (R$ 796,00); média de dezembro até agora: R$ 811,00",
+    "variacao_dia": "caiu R$ 6,00 (-0,8%) em relação ao pregão anterior (R$ 796,00, dia 9); média de dezembro até agora: R$ 811,00",
     "tendencia_futuro": "queda",
-    "texto_futuro": "Comparando com os R$ 790,00 de hoje, a bolsa de Londres convertida para o CCCV paga quase o mesmo para março de 2027 (R$ 786,88, -0,4%), R$ 777,17 para maio (-1,6%), R$ 773,01 para julho (-2,2%) e R$ 761,22 para março de 2028 (-3,6%, cerca de R$ 29 a menos). Ou seja: o mercado não está pagando mais que hoje para nenhum mês à frente.",
-    "curto_prazo": "Próximas semanas: Londres está no menor nível em vários meses e o RSI (termômetro de força) está em 32, perto da zona em que o preço costuma ter repiques curtos. Mas a colheita do Vietnã está no auge e os embarques sobem, o que tende a manter o preço pressionado. O dólar perto de R$ 5,78 ajuda a não cair tanto em reais.",
-    "medio_prazo": "3 a 6 meses: a curva aponta preços levemente abaixo de hoje (de R$ 777 a R$ 765 entre maio e novembro de 2027). Pode haver alta se o calor e a pouca chuva de dezembro no norte do ES e em Rondônia prejudicarem a safra 2027, ou se o Vietnã segurar as vendas. Pode cair mais se a safra brasileira de 2027 vier grande e os estoques continuarem subindo."
+    "texto_futuro": "Comparando com os R$ 790,00 do CCCV, Londres convertida para reais paga quase o mesmo para março de 2027 (R$ 786,88, -0,4%), R$ 777,17 para maio (-1,6%), R$ 773,01 para julho (-2,2%), R$ 765,04 para novembro (-3,2%) e R$ 761,23 para março de 2028 (-3,6%, cerca de R$ 29 a menos). O mercado não está pagando mais que hoje para nenhum mês à frente.",
+    "curto_prazo": "Próximas semanas: Londres caiu 6,3% na semana e 16% no mês, e o RSI (termômetro de força do preço) está em 32, perto do nível em que costumam acontecer repiques curtos, como o de quarta-feira (9/12). Mas a colheita do Vietnã está no auge e o preço do café lá caiu muito, o que tende a manter a bolsa pressionada. O dólar alto ajuda a segurar o preço em reais.",
+    "medio_prazo": "3 a 6 meses: a curva aponta preços um pouco abaixo de hoje (de R$ 777 a R$ 765 entre maio e novembro de 2027). Pode subir se o El Niño trouxer calor e seca entre janeiro e março no ES e em Rondônia e prejudicar a safra 2027. Pode cair mais se a safra de conilon/robusta do Brasil vier recorde, como a StoneX estima (26,6 milhões de sacas)."
   },
   "arabica": {
     "preco_hoje": 1461.0,
     "tendencia_futuro": "queda",
-    "texto": "O arábica dura fechou a R$ 1.461,00 no CCCV (-R$ 29,00, -1,9%) e o rio a R$ 1.041,00 (-R$ 42,00, -3,9%). Nova York ficou estável em 275,10 centavos por libra, mas os estoques da ICE vêm subindo e a bolsa paga bem menos para os próximos meses: cerca de R$ 1.350 para julho de 2027 (-7,6%) e R$ 1.237 para março de 2028 (-15%)."
+    "texto": "O arábica dura fechou ontem a R$ 1.461,00 no CCCV (-R$ 29,00, -1,9%) e o rio a R$ 1.041,00 (-R$ 42,00, -3,9%). Nova York ficou quase parada em 275,55 centavos por libra (+0,2%), mas os estoques da bolsa seguem subindo e ela paga bem menos para a frente: cerca de R$ 1.398 para maio (-4,3%), R$ 1.354 para julho de 2027 (-7,4%) e R$ 1.245 para março de 2028 (-14,8%)."
   },
   "fatores": [
-    {"fator": "Colheita e exportações do Vietnã", "efeito": "baixa", "explicacao": "O Vietnã exportou 1,67 milhão de toneladas de janeiro a novembro (+18%) e a colheita nova está entrando, aumentando a oferta de robusta."},
-    {"fator": "Fundos vendidos em Londres", "efeito": "baixa", "explicacao": "Os fundos têm a maior aposta na queda do robusta em quase 4 anos; se eles recomprarem, pode haver repiques rápidos."},
-    {"fator": "Estoques da bolsa de NY subindo", "efeito": "baixa", "explicacao": "Os estoques certificados de arábica passaram de 335 mil sacas, maior nível em 4,5 meses, com muito café brasileiro chegando."},
-    {"fator": "Dólar alto", "efeito": "alta", "explicacao": "O dólar subiu 1,8% hoje, para R$ 5,78, o que segura o preço em reais mesmo com a bolsa em queda."},
-    {"fator": "Clima no ES", "efeito": "alta", "explicacao": "Com o El Niño, dezembro deve ser mais quente e com chuva abaixo da média no norte e noroeste capixaba, o que pode afetar as lavouras de conilon."}
+    {"fator": "Safra recorde no Vietnã", "efeito": "baixa", "explicacao": "O USDA prevê 33,2 milhões de sacas no Vietnã (+5%) e a colheita está no auge, com o preço pago ao produtor de lá caindo forte."},
+    {"fator": "Safra grande no Brasil em 2027", "efeito": "baixa", "explicacao": "A StoneX estima colheita recorde de 26,6 milhões de sacas de conilon/robusta no Brasil em 2027."},
+    {"fator": "Fundos vendidos em Londres", "efeito": "neutro", "explicacao": "Os fundos têm a maior aposta na queda do robusta em quase 4 anos; isso pesa, mas se recomprarem pode haver repiques rápidos."},
+    {"fator": "Dólar alto", "efeito": "alta", "explicacao": "O dólar perto de R$ 5,78, o maior nível do mês, ajuda a segurar o preço do café em reais."},
+    {"fator": "El Niño e clima no ES", "efeito": "alta", "explicacao": "Há previsão de calor acima da média e chuva irregular no norte do ES, com risco de seca entre janeiro e março, o que pode afetar as lavouras de conilon."}
   ],
-  "commodities": "O dólar subiu 1,8% para R$ 5,78, com o mercado esperando juros mais altos nos EUA; isso ajuda o preço do café em reais. Açúcar (-1,4%), cacau (-4,1%) e milho (-2,0%) também caíram hoje, mostrando um dia fraco para as commodities agrícolas.",
+  "commodities": "O dólar ficou estável em R$ 5,78, perto do nível mais alto do mês, o que ajuda o café em reais. Açúcar (-1,4%), cacau (-3,4%) e milho (-0,6%) também caíram ontem, num dia fraco para as commodities agrícolas.",
   "o_que_observar": [
     "Se Londres rompe a mínima do ano (US$ 2.666/t)",
     "Ritmo de vendas e exportações do Vietnã em dezembro",
-    "Chuva no norte do ES e em Rondônia nas próximas semanas",
+    "Chuva e calor no norte do ES e em Rondônia nas próximas semanas",
     "Dólar perto de R$ 5,80",
-    "Estoques certificados da ICE"
+    "Estoques certificados da bolsa de Nova York"
   ],
   "noticias": [
-    {"titulo": "Café cai mais de 1% em Nova York e Londres com estoques em alta e avanço da colheita no Vietnã", "resumo": "Estoques de arábica na ICE chegaram a 335.712 sacas e o Vietnã exportou 1,67 milhão de toneladas até novembro (+18,3%).", "fonte": "Conexão MT / Portal do Agronegócio", "url": "https://conexaomt.com/agronegocio/cafe-cai-mais-de-1-em-nova-york-e-londres-com-estoques-em-alta-e-avanco-da-colheita-no-vietna/", "data": "2026-12-08"},
-    {"titulo": "Café ensaia recuperação em NY e Londres nesta 4ª feira, mas avanço dos estoques limita reação", "resumo": "Fundos tinham a maior posição vendida em robusta em quase 4 anos, e a colheita no Vietnã pressiona Londres.", "fonte": "Notícias Agrícolas", "url": "https://www.noticiasagricolas.com.br/noticia/432330", "data": "2026-12-02"},
-    {"titulo": "No preço mais baixo desde 2024, café conilon impõe desafio para o produtor", "resumo": "Conilon no menor nível desde o início de 2024 por boas safras no Brasil e no Vietnã, mesmo com quebra estimada de 20% no ES.", "fonte": "A Gazeta", "url": "https://www.agazeta.com.br/colunas/abdo-filho/no-preco-mais-baixo-desde-2024-cafe-conilon-impoe-desafio-para-o-produtor-1226", "data": "2026-12-02"},
-    {"titulo": "El Niño deve deixar dezembro mais quente e menos chuvoso no ES; entenda", "resumo": "Previsão de chuva abaixo da média e calor acima do normal no norte e noroeste capixaba em dezembro.", "fonte": "A Gazeta", "url": "https://www.agazeta.com.br/agora/el-nino-deve-deixar-dezembro-mais-quente-e-menos-chuvoso-no-es-entenda-1226", "data": "2026-12-01"},
-    {"titulo": "Dólar sobe mais de 1% e encosta em R$ 5,80 com perspectiva de Fed mais agressivo", "resumo": "O dólar subiu forte hoje com a expectativa de juros mais altos nos Estados Unidos.", "fonte": "Money Times", "url": "https://www.moneytimes.com.br/dolar-10-12-26-lils/", "data": "2026-12-10"}
+    {"titulo": "Café sobe em Nova York e Londres, e clima preocupa para a safra brasileira de 2027/28", "resumo": "USDA prevê safra recorde no Vietnã, StoneX estima 26,6 milhões de sacas de conilon/robusta no Brasil em 2027 e o El Niño traz risco de seca e calor entre janeiro e março.", "fonte": "Conexão MT / Portal do Agronegócio", "url": "https://conexaomt.com/agronegocio/cafe-sobe-em-nova-york-e-londres-e-clima-preocupa-para-a-safra-brasileira-de-2027-28/", "data": "2026-12-09"},
+    {"titulo": "Café cai mais de 1% em Nova York e Londres com estoques em alta e avanço da colheita no Vietnã", "resumo": "Estoques de arábica na bolsa subindo e exportações do Vietnã 18% maiores até novembro pressionam os preços.", "fonte": "Conexão MT / Portal do Agronegócio", "url": "https://conexaomt.com/agronegocio/cafe-cai-mais-de-1-em-nova-york-e-londres-com-estoques-em-alta-e-avanco-da-colheita-no-vietna/", "data": "2026-12-08"},
+    {"titulo": "Coffee cherry prices fall below $0.58/kg", "resumo": "No Vietnã, o preço do café pago ao produtor caiu 17% no mês e 36% no ano, com colheita maior; o USDA vê produção mundial recorde.", "fonte": "VnExpress International", "url": "https://e.vnexpress.net/news/business/economy/coffee-cherry-prices-fall-below-0-58-kg-5149422.html", "data": "2026-11-27"},
+    {"titulo": "No preço mais baixo desde 2024, café conilon impõe desafio para o produtor", "resumo": "Conilon no menor nível desde o início de 2024 por boas safras no Brasil e no Vietnã, mesmo com quebra estimada no ES.", "fonte": "A Gazeta", "url": "https://www.agazeta.com.br/colunas/abdo-filho/no-preco-mais-baixo-desde-2024-cafe-conilon-impoe-desafio-para-o-produtor-1226", "data": "2026-12-02"},
+    {"titulo": "El Niño deve deixar dezembro mais quente e menos chuvoso no ES; entenda", "resumo": "Previsão de chuva abaixo da média e calor acima do normal no norte e noroeste capixaba em dezembro.", "fonte": "A Gazeta", "url": "https://www.agazeta.com.br/agora/el-nino-deve-deixar-dezembro-mais-quente-e-menos-chuvoso-no-es-entenda-1226", "data": "2026-12-01"}
   ],
   "aviso": "Análise informativa baseada nos preços do dia e em notícias. Não é recomendação de compra ou venda."
 }
