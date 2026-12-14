@@ -1,53 +1,54 @@
 {
   "data": "2026-12-14",
-  "gerado_em": "2026-12-14T06:55:00-03:00",
-  "titulo": "Colheita do Vietnã mantém conilon pressionado: R$ 774 no CCCV",
-  "resumo": "O conilon fechou sexta (11/12) a R$ 774,00 no CCCV, queda de R$ 16,00 (-2,0%) no dia e de R$ 48,00 no mês. Londres paga quase o mesmo que hoje até julho e um pouco menos depois (até R$ 27/saca abaixo em mar/28), por causa da oferta grande do Vietnã.",
+  "gerado_em": "2026-12-14T17:18:31-03:00",
+  "titulo": "Fechamento: conilon cai a R$ 769 no CCCV e Londres devolve a alta",
+  "resumo": "Hoje (14/12) o conilon fechou a R$ 769,00 no CCCV, queda de R$ 5,00 (-0,6%) e R$ 53,00 abaixo do dia 1º. Londres paga menos que hoje para todos os meses, de R$ 2 a menos em março/27 até R$ 24 a menos em março/28, por causa da safra grande do Vietnã.",
   "expectativa": {
     "mundo": {
       "tendencia": "queda",
-      "texto": "Londres está perto do menor preço do ano porque o Vietnã colhe uma safra maior e exporta forte, e os fundos apostam na queda. Os próximos meses pagam igual ou um pouco abaixo de hoje; o que pode virar o jogo é o clima (El Niño) ou o vietnamita segurar o café."
+      "texto": "Londres subiu de manhã, mas não segurou e fechou em baixa, perto do menor preço do ano. O Vietnã colhe uma safra recorde e os próximos meses pagam um pouco menos que hoje; o que pode frear a queda é o vietnamita segurar as vendas ou o clima atrapalhar no Brasil."
     },
     "espirito_santo": {
       "tendencia": "estavel",
-      "texto": "No ES o preço deve seguir colado em Londres, sem grande folga para subir no curto prazo. O calor e a chuva irregular do El Niño até março podem atrapalhar o enchimento dos grãos e dar algum apoio ao CCCV na safra 2027."
+      "texto": "O CCCV caiu bem menos que nas últimas sessões (R$ 5,00 hoje) e segue colado em Londres. A safra 2026 do ES foi menor e o El Niño pode atrapalhar a de 2027, o que dá algum apoio, mas sem força para subir enquanto a oferta lá fora for grande."
     }
   },
   "conilon": {
-    "preco_hoje": 774.0,
-    "variacao_dia": "caiu R$ 16,00 (-2,0%) em relação ao pregão anterior (R$ 790,00 em 10/12)",
+    "preco_hoje": 769.0,
+    "variacao_dia": "caiu R$ 5,00 (-0,6%) em relação ao pregão anterior (R$ 774,00 em 11/12)",
     "tendencia_futuro": "queda",
-    "texto_futuro": "Convertendo Londres para o CCCV, março/27 paga cerca de R$ 778,83 (R$ 4,83 ou 0,6% acima de hoje). Maio e julho/27 ficam praticamente iguais a hoje (R$ 772,62 e R$ 769,17). Daí para frente o preço cai um pouco: setembro/27 R$ 765,04 (-1,2%), novembro/27 R$ 752,97 (-2,7%) e março/28 R$ 746,77 (-3,5%). Ou seja, o mercado não paga mais para esperar: a curva está quase reta, levemente para baixo.",
-    "curto_prazo": "Próximas semanas: Londres está perto da mínima do ano (US$ 2.673/t, mínima de 52 semanas US$ 2.626) depois de cair cerca de 17% em um mês. Com o mercado tão vendido, pode haver repiques rápidos, mas enquanto o Vietnã seguir colhendo e embarcando forte a tendência é de preço pressionado. Fim de ano costuma ter pouco negócio, o que aumenta os sobe-e-desce.",
-    "medio_prazo": "3 a 6 meses: a colheita vietnamita termina no começo do ano e a oferta deles tende a diminuir. O ponto-chave é o clima no Brasil: o El Niño até março/abril pode trazer calor e chuva irregular no ES e em Rondônia na fase de enchimento dos grãos. Se isso reduzir a safra 2027 de conilon, o preço pode reagir; se a safra vier cheia, a pressão continua."
+    "texto_futuro": "Convertendo Londres para o CCCV, todos os vencimentos pagam menos que hoje: janeiro/27 cerca de R$ 758,95 (-1,3%), março/27 R$ 766,58 (só R$ 2,42 a menos), maio/27 R$ 761,38 (-1,0%), julho/27 R$ 757,92 (-1,4%), setembro/27 R$ 754,11 (-1,9%) e março/28 R$ 745,10 (R$ 23,90 ou 3,1% abaixo). A curva está quase reta e levemente para baixo: o mercado não paga mais para esperar. Obs.: o preço 'de hoje' da bolsa usado na conta é o da coleta (US$ 2.636/t, igual ao de sexta); no fechamento de hoje o janeiro estava em US$ 2.607/t e o março em US$ 2.629/t.",
+    "curto_prazo": "Próximas semanas: Londres caiu 18,8% em um mês e o indicador de força (RSI 25,7) mostra o mercado muito vendido, o que costuma trazer repiques rápidos, como o desta manhã. Mas enquanto a colheita do Vietnã e do Brasil seguir boa, a tendência é de preço pressionado. Com o fim de ano, os negócios ficam mais fracos e os sobe-e-desce podem aumentar.",
+    "medio_prazo": "3 a 6 meses: a colheita vietnamita termina no começo do ano e, se os produtores de lá continuarem segurando o café, a oferta pode ficar mais curta. No Brasil, o ponto-chave é o El Niño até março/abril no ES e em Rondônia: se calor e chuva irregular reduzirem a safra 2027 de conilon, o preço pode reagir; se a safra vier cheia, a pressão continua."
   },
   "arabica": {
-    "preco_hoje": 1450.0,
+    "preco_hoje": 1452.0,
     "tendencia_futuro": "queda",
-    "texto": "No CCCV o arábica dura fechou a R$ 1.450,00 (-R$ 11,00) e o rio a R$ 1.031,00 (-R$ 10,00). Em Nova York o contrato março/27 está em 273,80 centavos de dólar por libra-peso. Os vencimentos seguintes pagam bem menos: maio/27 equivale a cerca de R$ 1.382,37 (-4,7%) e março/28 a R$ 1.212,91 (-16,4%), porque os estoques da bolsa voltaram a subir e o mercado espera mais café à frente."
+    "texto": "No CCCV o arábica dura ficou estável em R$ 1.452,00 (+R$ 2,00) e o rio subiu para R$ 1.045,00 (+R$ 14,00). Em Nova York o março/27 fechou perto de 270,70 centavos de dólar por libra-peso (sexta: 273,10). Os vencimentos seguintes pagam menos: maio/27 equivale a cerca de R$ 1.367,62 (-5,8%) e março/28 a R$ 1.212,97 (-16,5%), porque os estoques da bolsa subiram e o mercado espera mais café à frente."
   },
   "fatores": [
-    {"fator": "Colheita e exportação do Vietnã", "efeito": "baixa", "explicacao": "O Vietnã exportou cerca de 27,8 milhões de sacas de janeiro a novembro (+18,3%) e a USDA estima safra 5% maior, o que derruba Londres."},
-    {"fator": "Fundos vendidos em robusta", "efeito": "baixa", "explicacao": "Os fundos ampliaram apostas na queda, mas com o preço já muito baixo podem recomprar e provocar repiques."},
-    {"fator": "Estoques da bolsa de NY", "efeito": "baixa", "explicacao": "Os estoques certificados de arábica subiram para cerca de 403 mil sacas (+116% desde meados de novembro), tirando força de Nova York."},
-    {"fator": "El Niño e clima no Brasil", "efeito": "alta", "explicacao": "Calor acima da média e chuva irregular até março podem prejudicar floradas e enchimento dos grãos da safra 2027."},
-    {"fator": "Exportações do Brasil", "efeito": "neutro", "explicacao": "O Brasil exportou 4,43 milhões de sacas em novembro (+22,3%); o conilon/robusta somou 6,5 milhões no ano (+72,6%), sinal de demanda, mas também de bastante oferta."},
-    {"fator": "Dólar", "efeito": "alta", "explicacao": "O dólar a R$ 5,74 (alta de 1,8% no mês) ajuda a segurar o preço em reais quando a bolsa cai."}
+    {"fator": "Safra recorde do Vietnã", "efeito": "baixa", "explicacao": "O escritório do USDA no Vietnã projeta 33,2 milhões de sacas na safra 2026/27 (+5%), e a colheita corre bem."},
+    {"fator": "Vietnamita segurando vendas", "efeito": "alta", "explicacao": "Com o preço baixo, os produtores do Vietnã não estão vendendo agora, o que pode limitar a queda."},
+    {"fator": "Estoques da bolsa de NY", "efeito": "baixa", "explicacao": "Os estoques certificados de arábica voltaram a subir e tiram força de Nova York."},
+    {"fator": "El Niño e clima no ES", "efeito": "alta", "explicacao": "Calor e chuva irregular até o início do ano podem prejudicar o enchimento dos grãos da safra 2027 de conilon."},
+    {"fator": "Compras de fundos de índice", "efeito": "alta", "explicacao": "O rebalanceamento anual dos índices de commodities pode trazer compras de 8 a 11 mil contratos de café no começo de 2027."},
+    {"fator": "Dólar", "efeito": "alta", "explicacao": "O dólar subiu 0,5% hoje, para R$ 5,77 (alta de 2,3% no mês), o que ajuda a segurar o preço em reais."}
   ],
-  "commodities": "O dólar está em R$ 5,74 e forte lá fora (índice DXY em 105,7, perto da máxima do ano), o que costuma pesar nas commodities em dólar mas ajuda o preço em reais. Petróleo (Brent US$ 85,50) e cacau caíram na semana, num clima geral de baixa.",
+  "commodities": "O dólar está em R$ 5,77 e forte lá fora (índice DXY em 105,9, na máxima do ano). Açúcar (+3,3%) e cacau (+2,6%) subiram hoje, mas o café não acompanhou.",
   "o_que_observar": [
-    "Ritmo da colheita e das vendas no Vietnã",
-    "Chuva e calor no norte do ES e em Rondônia até março (El Niño)",
-    "Se Londres segura acima de US$ 2.626/t, a mínima do ano",
+    "Se Londres segura acima da mínima do ano (US$ 2.601/t)",
+    "Ritmo de vendas dos produtores do Vietnã",
+    "Chuva e calor no norte do ES e em Rondônia (El Niño)",
     "Estoques da bolsa de Nova York",
-    "Dólar perto de R$ 5,75"
+    "Dólar perto de R$ 5,80"
   ],
   "noticias": [
-    {"titulo": "Preços do café desabam nas bolsas e saca cai até R$ 50 no país", "resumo": "Na sexta, Londres caiu mais de 4% e NY recuou com a safra vietnamita maior e a alta dos estoques da bolsa; o físico brasileiro acompanhou.", "fonte": "Folha Agrícola / Notícias Agrícolas", "url": "https://folhaagricola.com.br/2026/12/13/cafe-robusta-despenca-mais-de-4-em-londres-arabica-recua-em-ny-e-baixas-chegam-ao-mercado-fisico-brasileiro/", "data": "2026-12-13"},
-    {"titulo": "Safra do Vietnã derruba preço do conilon capixaba e desafia mercado em 2027", "resumo": "Conilon no ES caiu cerca de 10% em 16 dias com a oferta vietnamita e os fundos vendidos; El Niño e retenção no Vietnã podem frear a queda.", "fonte": "Folha Vitória", "url": "https://www.folhavitoria.com.br/economia/agronegocio/safra-do-vietna-derruba-preco-do-conilon-capixaba-e-desafia-mercado-em-2027/", "data": "2026-12-04"},
-    {"titulo": "Brasil exporta 4,4 milhões de sacas de café em novembro", "resumo": "Exportações subiram 22,3% com a volta das compras dos EUA; robusta/conilon acumula alta de 72,6% no ano.", "fonte": "Cecafé", "url": "https://www.cecafe.com.br/publicacoes/noticias/brasil-exporta-4-4-milhoes-sacas-cafe-novembro-20261209/", "data": "2026-12-09"},
-    {"titulo": "Clima irregular afeta floradas e aumenta preocupação com a safra de café em 2027", "resumo": "Chuva irregular desuniformizou floradas e os modelos indicam calor acima da média até fevereiro, com El Niño até abril.", "fonte": "Notícias Agrícolas", "url": "https://www.noticiasagricolas.com.br/videos/tempo-e-clima/432260-clima-irregular-afeta-floradas-e-aumenta-preocupacao-com-a-safra-de-cafe-em-2027.html", "data": "2026-12-01"},
-    {"titulo": "Café dá continuidade à recuperação das cotações em NY, apesar dos sinais de ampla oferta", "resumo": "Estoques da bolsa de NY voltaram ao maior nível em 4 meses e embarques do Vietnã seguem fortes, pesando em Londres.", "fonte": "Safras & Mercado", "url": "https://safras.com.br/cafe-da-continuidade-a-recuperacao-das-cotacoes-em-ny-apesar-dos-sinais-de-ampla-oferta", "data": "2026-12-03"}
+    {"titulo": "Café robusta sobe 1,89% em Londres e arábica reage em Nova York após forte queda", "resumo": "Na manhã de hoje as bolsas tentaram recuperar a queda de sexta; o USDA projeta safra recorde no Vietnã e o rebalanceamento de índices pode trazer compras em 2027.", "fonte": "NX1 / Portal do Agronegócio", "url": "https://nx1.com.br/2026/12/14/cafe-robusta-sobe-189-em-londres-e-arabica-reage-em-nova-york-apos-forte-queda/", "data": "2026-12-14"},
+    {"titulo": "Weekly Ag Markets Update - 12/14/2026", "resumo": "Londres renovou mínimas na semana; colheitas no Vietnã e no Brasil correm bem, mas os produtores vietnamitas não estão vendendo.", "fonte": "PRICE Futures Group", "url": "https://blog.pricegroup.com/2026/12/14/weekly-ag-markets-update-12-14-2026/", "data": "2026-12-14"},
+    {"titulo": "Preços do café desabam nas bolsas e saca cai até R$ 50 no país", "resumo": "Na sexta, Londres caiu mais de 4% e NY recuou com a safra vietnamita maior e a alta dos estoques da bolsa; o físico brasileiro acompanhou.", "fonte": "Folha Agrícola", "url": "https://folhaagricola.com.br/2026/12/13/cafe-robusta-despenca-mais-de-4-em-londres-arabica-recua-em-ny-e-baixas-chegam-ao-mercado-fisico-brasileiro/", "data": "2026-12-13"},
+    {"titulo": "No preço mais baixo desde 2024, café conilon impõe desafio para o produtor", "resumo": "Mesmo com a safra capixaba menor, as boas colheitas no Brasil e no Vietnã derrubaram o conilon; o El Niño é a incógnita para 2027.", "fonte": "A Gazeta", "url": "https://www.agazeta.com.br/colunas/abdo-filho/no-preco-mais-baixo-desde-2024-cafe-conilon-impoe-desafio-para-o-produtor-1226", "data": "2026-12-02"},
+    {"titulo": "Brasil exporta 4,4 milhões de sacas de café em novembro", "resumo": "Exportações subiram 22,3% em novembro, sinal de demanda firme mas também de bastante café disponível.", "fonte": "Cecafé", "url": "https://www.cecafe.com.br/publicacoes/noticias/brasil-exporta-4-4-milhoes-sacas-cafe-novembro-20261209/", "data": "2026-12-09"},
+    {"titulo": "Clima irregular afeta floradas e aumenta preocupação com a safra de café em 2027", "resumo": "Chuva irregular desuniformizou floradas e os modelos indicam calor acima da média, com El Niño até abril.", "fonte": "Notícias Agrícolas", "url": "https://www.noticiasagricolas.com.br/videos/tempo-e-clima/432260-clima-irregular-afeta-floradas-e-aumenta-preocupacao-com-a-safra-de-cafe-em-2027.html", "data": "2026-12-01"}
   ],
   "aviso": "Análise informativa baseada nos preços do dia e em notícias. Não é recomendação de compra ou venda."
 }
