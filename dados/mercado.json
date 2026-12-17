@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T16:55:44-03:00",
+  "gerado_em": "2026-12-17T17:15:55-03:00",
   "cccv": {
     "mes": "dezembro",
     "ano": 2026,
@@ -108,9 +108,9 @@
     }
   },
   "dolar": {
-    "cotacao": 5.6752,
-    "var_dia_pct": -1.509839991669844,
-    "var_mes_pct": -1.872568513875678,
+    "cotacao": 5.6753,
+    "var_dia_pct": -1.5081045434035607,
+    "var_mes_pct": -1.8708394570761662,
     "fonte": "TradingView"
   },
   "robusta": {
@@ -337,17 +337,17 @@
     "indice_dolar": {
       "simbolo": "TVC:DXY",
       "nome": "Índice do dólar (DXY)",
-      "preco": 106.061,
-      "var_dia_pct": -0.49255999849885673,
-      "var_semana_pct": 1.2989369729038058,
-      "var_mes_pct": 2.3744944546867384,
-      "var_3m_pct": 5.809174165486151,
-      "var_ano_pct": 7.99629358097101,
+      "preco": 106.042,
+      "var_dia_pct": -0.5103859793969161,
+      "var_semana_pct": 1.2807900593117623,
+      "var_mes_pct": 2.356154863370047,
+      "var_3m_pct": 5.790219278118081,
+      "var_ano_pct": 7.976946888237214,
       "max_52s": 106.65,
       "min_52s": 95.551,
-      "sma50": 103.33616,
-      "sma200": 100.70738999999999,
-      "rsi": 67.23134894025986,
+      "sma50": 103.33578,
+      "sma200": 100.70729499999999,
+      "rsi": 66.96022359024724,
       "sinal_tecnico": 0.3474025974025974,
       "fonte": "TradingView",
       "unidade": "pontos"
@@ -409,7 +409,7 @@
           "vs_hoje_cccv_pct": -2.25
         }
       ],
-      "diferencial_cccv_rs_saca": -151.79,
+      "diferencial_cccv_rs_saca": -151.8,
       "contrato_referencia": "Jan/27",
       "resumo": {
         "acima_de_hoje": 2,
@@ -460,7 +460,7 @@
           "vs_hoje_cccv_pct": -15.41
         }
       ],
-      "diferencial_cccv_rs_saca": -633.47,
+      "diferencial_cccv_rs_saca": -633.51,
       "contrato_referencia": "Mar/27",
       "resumo": {
         "acima_de_hoje": 0,
