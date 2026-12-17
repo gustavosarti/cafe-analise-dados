@@ -1,107 +1,53 @@
 {
   "data": "2026-12-17",
-  "gerado_em": "2026-12-17T06:55:00-03:00",
-  "titulo": "Conilon firme a R$ 769 no CCCV; Londres recua e Vietnã ainda pesa",
-  "resumo": "O conilon fechou ontem (16/12) em R$ 769,00 no CCCV, R$ 2,00 (+0,3%) acima do dia 15. A bolsa paga quase o mesmo nos próximos meses: R$ 7,25 a mais em março/27 e até R$ 10,71 a menos em março/28, porque a safra recorde do Vietnã segue pesando.",
+  "gerado_em": "2026-12-17T17:18:00-03:00",
+  "titulo": "Fechamento: conilon a R$ 771 no CCCV; NY dispara e Londres sobe",
+  "resumo": "O conilon fechou hoje (17/12) em R$ 771,00 no CCCV, R$ 2,00 (+0,3%) acima de ontem. A bolsa de Londres paga um pouco mais no início de 2027 (R$ 7,49 a mais em março) e até R$ 17,37 a menos em março/28, porque a safra recorde do Vietnã e do Brasil deve aumentar a oferta.",
   "expectativa": {
     "mundo": {
       "tendencia": "queda",
-      "texto": "Londres está em US$ 2.659/t, 15,6% abaixo de um mês atrás e perto da mínima do ano (US$ 2.542/t). O Vietnã tem metade da safra colhida, prevista em recorde de 33,2 milhões de sacas, e exporta 18,3% mais que no ano passado, o que mantém o preço mundial pressionado; recompras dos fundos podem dar repiques."
+      "texto": "Londres subiu hoje para US$ 2.710/t (+US$ 36), mas ainda está 14% abaixo de um mês atrás e perto da mínima do ano (US$ 2.542/t). O USDA prevê safra mundial recorde de 191,6 milhões de sacas e a StoneX aumentou a sobra de café no mundo para 13,9 milhões de sacas, o que tende a manter o preço pressionado; a alta de hoje veio mais do dólar fraco e de recompras dos fundos."
     },
     "espirito_santo": {
       "tendencia": "estavel",
-      "texto": "O CCCV parou de cair: R$ 774 → R$ 769 → R$ 767 → R$ 769 nos últimos pregões. A bolsa indica preço perto do atual no primeiro semestre; dezembro mais quente e com menos chuva no norte do ES (El Niño) pode preocupar para a safra 2027 e dar algum apoio ao preço local."
+      "texto": "O CCCV parou de cair: R$ 769 → R$ 767 → R$ 769 → R$ 771 nos últimos pregões, depois de começar o mês em R$ 822. A bolsa indica preço perto do atual no primeiro semestre; o calor e a chuva irregular do El Niño no norte do ES podem preocupar para a safra 2027 e dar algum apoio ao preço local."
     }
   },
   "conilon": {
-    "preco_hoje": 769.0,
-    "variacao_dia": "subiu R$ 2,00 (+0,3%) em relação ao pregão anterior (R$ 767,00 em 15/12); cotação de 16/12, a de hoje sai à tarde",
+    "preco_hoje": 771.0,
+    "variacao_dia": "subiu R$ 2,00 (+0,3%) em relação ao pregão anterior (R$ 769,00 em 16/12)",
     "tendencia_futuro": "estavel",
-    "texto_futuro": "Convertendo os vencimentos de Londres para o CCCV, o mercado paga um pouco mais que os R$ 769,00 de hoje no curto prazo: R$ 776,25 em março/27 (+0,9%) e R$ 770,04 em maio/27 (praticamente igual). Depois paga um pouco menos: R$ 765,89 em julho/27 (-0,4%), R$ 762,09 em setembro/27 (-0,9%), R$ 761,75 em novembro/27 (-0,9%) e R$ 758,29 em março/28 (-1,4%). A bolsa não espera alta nem queda forte, só um leve recuo mais para frente com mais café do Vietnã e do Brasil entrando.",
-    "curto_prazo": "Próximas semanas: Londres voltou a recuar (US$ 15 a menos, -0,6%) depois do repique da véspera. A colheita do Vietnã avança, mas os produtores de lá estão segurando vendas porque o preço caiu, o que limita a pressão. O preço tende a oscilar perto do nível atual no CCCV, com altas e baixas pequenas.",
-    "medio_prazo": "3 a 6 meses: a oferta mundial deve seguir folgada (Vietnã recorde e boa safra do Brasil em 2027), o que tende a segurar o preço. O ponto de atenção é o clima no ES: se o calor e a chuva abaixo da média do El Niño prejudicarem as lavouras de conilon, a oferta capixaba fica menor e o CCCV pode se sustentar melhor que Londres."
+    "texto_futuro": "Convertendo os vencimentos de Londres para o CCCV, o mercado paga um pouco mais que os R$ 771,00 de hoje no curto prazo: R$ 778,49 em março/27 (+1,0%) e R$ 772,70 em maio/27 (praticamente igual). Depois paga um pouco menos: R$ 768,62 em julho/27 (-0,3%), R$ 764,19 em setembro/27 (-0,9%), R$ 758,40 em novembro/27 (-1,6%), R$ 755,34 em janeiro/28 (-2,0%) e R$ 753,63 em março/28 (-2,3%). A bolsa não espera alta nem queda forte, só um leve recuo mais para frente, quando entra a safra 2027 do Brasil (conilon recorde previsto pela StoneX) e mais café do Vietnã.",
+    "curto_prazo": "Próximas semanas: Londres subiu 1,3% hoje, acompanhando a disparada de Nova York e o dólar mais fraco no mundo. Com o preço perto da mínima do ano e os produtores do Vietnã e do Brasil vendendo devagar, pode haver novos repiques, mas a colheita do Vietnã segue entrando. O preço no CCCV tende a oscilar perto do nível atual. Observação: o dólar caiu 1,5% hoje (R$ 5,6753), o que reduz o valor em reais da alta da bolsa.",
+    "medio_prazo": "3 a 6 meses: a oferta mundial deve seguir folgada (Vietnã recorde e safra grande no Brasil em 2027, com conilon recorde de 26,6 milhões de sacas na previsão da StoneX), o que tende a segurar o preço. O ponto de atenção é o clima no ES: se o calor e a chuva irregular do El Niño prejudicarem as lavouras de conilon, a expectativa de safra pode cair e o preço reagir."
   },
   "arabica": {
-    "preco_hoje": 1451.0,
+    "preco_hoje": 1488.0,
     "tendencia_futuro": "queda",
-    "texto": "O arábica dura caiu R$ 25,00 ontem no CCCV, para R$ 1.451,00 (-1,7%), e o rio caiu R$ 34,00, para R$ 1.025,00 (-3,2%). Nova York chegou a cair perto de 2% durante o dia com os estoques da bolsa subindo (426.872 sacas, maior nível em seis meses); a última leitura da coleta mostra 274,05 centavos de dólar por libra-peso. Os vencimentos pagam bem menos que hoje: R$ 1.385,90 em maio/27 (-4,5%) e R$ 1.231,72 em março/28 (-15,1%), porque o mercado espera mais café do Brasil."
+    "texto": "Dia forte para o arábica: no CCCV a dura subiu R$ 37,00 (+2,5%) para R$ 1.488,00 e a rio subiu R$ 41,00 (+4,0%) para R$ 1.066,00. Nova York subiu cerca de 3,7% (282,6 centavos de dólar por libra-peso), no maior nível em um mês e meio, com dólar fraco e fundos recomprando. Mas os vencimentos seguintes pagam menos que hoje: R$ 1.419,31 em maio/27 (-4,6%) até R$ 1.258,66 em março/28 (-15,4%), por causa da safra grande do Brasil e dos estoques da bolsa, que subiram para 452 mil sacas."
   },
   "fatores": [
-    {
-      "fator": "Safra recorde do Vietnã",
-      "efeito": "baixa",
-      "explicacao": "O USDA prevê 33,2 milhões de sacas (+5%) e as exportações de janeiro a novembro subiram 18,3%, aumentando a oferta de robusta."
-    },
-    {
-      "fator": "Produtor do Vietnã segurando vendas",
-      "efeito": "alta",
-      "explicacao": "Com o preço em queda, os vietnamitas vendem devagar, o que alivia um pouco a pressão de curto prazo."
-    },
-    {
-      "fator": "Clima no ES (El Niño)",
-      "efeito": "alta",
-      "explicacao": "Dezembro deve ser mais quente e com chuva um pouco abaixo da média no norte e noroeste do ES, o que pode afetar a safra 2027 de conilon."
-    },
-    {
-      "fator": "Estoques da bolsa de Nova York",
-      "efeito": "baixa",
-      "explicacao": "Os estoques certificados de arábica mais que dobraram desde novembro, o que pesa no arábica."
-    },
-    {
-      "fator": "Vendas lentas no Brasil",
-      "efeito": "alta",
-      "explicacao": "Segundo a Safras & Mercado, 62% da safra estava vendida em 9/12, contra 69% um ano antes: o produtor brasileiro também vende devagar."
-    },
-    {
-      "fator": "Dólar",
-      "efeito": "neutro",
-      "explicacao": "O dólar está em R$ 5,7559, praticamente estável no dia (-0,1%)."
-    }
+    {"fator": "Safra mundial recorde", "efeito": "baixa", "explicacao": "O USDA elevou a safra mundial 2026/27 para 191,6 milhões de sacas e a StoneX vê sobra de 13,9 milhões de sacas."},
+    {"fator": "Dólar fraco no mundo", "efeito": "alta", "explicacao": "O dólar caiu, o que estimulou recompras dos fundos e puxou as bolsas de Nova York e Londres para cima hoje."},
+    {"fator": "Real mais forte", "efeito": "baixa", "explicacao": "O dólar caiu 1,5% para R$ 5,6753: cada dólar recebido vale menos em reais, o que limitou a alta no CCCV."},
+    {"fator": "Clima no ES (El Niño)", "efeito": "alta", "explicacao": "Dezembro mais quente e com chuva irregular no norte do ES aumenta a necessidade de irrigação e pode afetar a safra 2027 de conilon."},
+    {"fator": "Vendas lentas no Brasil", "efeito": "alta", "explicacao": "Segundo a Safras & Mercado, 62% da safra estava vendida em 9/12, contra 69% um ano antes e 73% na média de cinco anos."},
+    {"fator": "Estoques da bolsa de Nova York", "efeito": "baixa", "explicacao": "Os estoques certificados de arábica chegaram a 452.281 sacas, o maior nível em quase sete meses, o que pesa no arábica."}
   ],
-  "commodities": "O dólar está em R$ 5,7559, quase parado. Açúcar (+1,0%) e cacau (+0,4%) subiram um pouco no dia, sem efeito direto relevante sobre o café.",
+  "commodities": "O dólar caiu 1,5% frente ao real (R$ 5,6753) e o petróleo Brent subiu 4,0% (US$ 89,66), movimento que ajudou a puxar as commodities para cima hoje; cacau (+4,3%) e açúcar (+1,8%) também subiram.",
   "o_que_observar": [
-    "Cotação de hoje no CCCV, que sai à tarde",
+    "Se a alta de Londres continua amanhã ou se foi só um repique",
     "Se Londres se mantém acima da mínima do ano (US$ 2.542/t)",
-    "Ritmo de vendas dos produtores do Vietnã",
-    "Chuva no norte do ES nos próximos dias",
-    "Vencimento do contrato de dezembro em Nova York (18/12), que pode trazer oscilação"
+    "Vencimento do contrato de dezembro em Nova York (18/12), que pode trazer oscilação",
+    "Chuva e calor no norte do ES nos próximos dias",
+    "Dólar frente ao real, que caiu forte hoje"
   ],
   "noticias": [
-    {
-      "titulo": "Café arábica perde quase 2% em Nova York, enquanto robusta busca recuperação em Londres",
-      "resumo": "Arábica recuou com estoques da bolsa no maior nível em seis meses e clima favorável no Brasil; robusta subiu pouco, limitada pela safra do Vietnã.",
-      "fonte": "Goiás 24h / Notícias Agrícolas",
-      "url": "https://www.goias246.com.br/noticia/36145/agronegocios/cafe-arabica-perde-quase-2-em-nova-york-enquanto-robusta-busca-recuperacao-em-londres.html",
-      "data": "2026-12-16"
-    },
-    {
-      "titulo": "Café arábica cai até 2,29% em Nova York, e Brasil tem terceiro maior volume exportado para novembro",
-      "resumo": "O Brasil exportou 4,4 milhões de sacas em novembro, segundo o Cecafé (+22,3% sobre novembro de 2025); o Vietnã exportou 18,3% mais no ano.",
-      "fonte": "MinutoMT / Portal do Agronegócio",
-      "url": "https://minutomt.com.br/agro/cafe-arabica-cai-ate-229-em-nova-york-e-brasil-tem-terceiro-maior-volume-exportado-para-novembro/",
-      "data": "2026-12-16"
-    },
-    {
-      "titulo": "Café volta a subir nas bolsas internacionais, com reversão em Londres e recompras de posições em Nova York",
-      "resumo": "Robusta subiu após três quedas seguidas; vendas da safra brasileira estão mais lentas que a média, segundo a Safras & Mercado.",
-      "fonte": "Notícias Agrícolas",
-      "url": "https://www.noticiasagricolas.com.br/noticia/433106",
-      "data": "2026-12-15"
-    },
-    {
-      "titulo": "Vietnamese coffee growers hold back sales amid prospects for a record harvest",
-      "resumo": "Com o preço local em queda e metade da safra colhida, produtores do Vietnã estão segurando as vendas.",
-      "fonte": "UkrAgroConsult",
-      "url": "https://ukragroconsult.com/en/news/vietnamese-coffee-growers-hold-back-sales-amid-prospects-for-a-record-harvest/",
-      "data": "2026-12-10"
-    },
-    {
-      "titulo": "El Niño deve deixar dezembro mais quente e menos chuvoso no ES; entenda",
-      "resumo": "Climatempo prevê chuva um pouco abaixo da média no norte e noroeste do ES e temperaturas acima do normal em dezembro.",
-      "fonte": "A Gazeta",
-      "url": "https://www.agazeta.com.br/agora/el-nino-deve-deixar-dezembro-mais-quente-e-menos-chuvoso-no-es-entenda-1226",
-      "data": "2026-12-01"
-    }
+    {"titulo": "Café arábica atinge máximas em um mês e meio em NY com dólar fraco e cobertura de posições vendidas", "resumo": "Arábica subiu 2,4% com dólar fraco, recompras dos fundos e alta do petróleo; estoques da bolsa no maior nível em quase sete meses.", "fonte": "Safras & Mercado", "url": "https://safras.com.br/cafe-arabica-atinge-maximas-em-um-mes-e-meio-em-ny-com-dolar-fraco-e-cobertura-de-posicoes-vendidas", "data": "2026-12-17"},
+    {"titulo": "Café arábica sobe mais de 1% em Nova York, e robusta avança em Londres apesar da previsão de safra mundial recorde", "resumo": "USDA elevou a safra mundial para 191,6 milhões de sacas; StoneX prevê conilon recorde de 26,6 milhões de sacas no Brasil em 2027/28.", "fonte": "NX1 / Portal do Agronegócio", "url": "https://nx1.com.br/2026/12/17/cafe-arabica-sobe-mais-de-1-em-nova-york-e-robusta-avanca-em-londres-apesar-da-previsao-de-safra-mundial-recorde/", "data": "2026-12-17"},
+    {"titulo": "Café arábica cai até 2,29% em Nova York, e Brasil tem terceiro maior volume exportado para novembro", "resumo": "O Brasil exportou 4,4 milhões de sacas em novembro, segundo o Cecafé; o Vietnã exportou 18,3% mais no ano.", "fonte": "MinutoMT / Portal do Agronegócio", "url": "https://minutomt.com.br/agro/cafe-arabica-cai-ate-229-em-nova-york-e-brasil-tem-terceiro-maior-volume-exportado-para-novembro/", "data": "2026-12-16"},
+    {"titulo": "Super El Niño se aproxima do pico máximo e impacta clima em dezembro", "resumo": "No norte do ES, calor e chuva irregular podem aumentar a demanda de irrigação nas lavouras de conilon.", "fonte": "Compre Rural", "url": "https://www.comprerural.com/el-nino-pico-dezembro-2026-chuva-agro/", "data": "2026-12-02"},
+    {"titulo": "El Niño deve deixar dezembro mais quente e menos chuvoso no ES; entenda", "resumo": "Climatempo prevê chuva um pouco abaixo da média no norte e noroeste do ES e temperaturas acima do normal em dezembro.", "fonte": "A Gazeta", "url": "https://www.agazeta.com.br/agora/el-nino-deve-deixar-dezembro-mais-quente-e-menos-chuvoso-no-es-entenda-1226", "data": "2026-12-01"}
   ],
   "aviso": "Análise informativa baseada nos preços do dia e em notícias. Não é recomendação de compra ou venda."
 }
