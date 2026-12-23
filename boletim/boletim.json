@@ -1,109 +1,51 @@
 {
-  "data": "2026-12-22",
-  "gerado_em": "2026-12-22T17:20:00-03:00",
-  "titulo": "Fechamento: conilon sobe para R$ 800 no CCCV com Londres firme",
-  "resumo": "O conilon fechou hoje (22/12) a R$ 800,00 no CCCV, alta de R$ 13,00 (+1,7%). Londres paga um pouco mais só em março/27 (R$ 805,77) e menos depois, até R$ 780,32 em maio/28 (R$ 19,68 abaixo), por causa da safra mundial recorde.",
+  "data": "2026-12-23",
+  "gerado_em": "2026-12-23T06:50:00-03:00",
+  "titulo": "Conilon volta a R$ 800 com Londres em alta e fundos recomprando",
+  "resumo": "O conilon fechou ontem (22/12) a R$ 800,00 no CCCV, alta de R$ 13,00 (+1,7%). Os próximos meses de Londres pagam quase o mesmo que hoje: de R$ 805 em março a R$ 784 em maio/2028 (até R$ 16 a menos), pela safra recorde esperada no Vietnã.",
   "expectativa": {
     "mundo": {
       "tendencia": "estavel",
-      "texto": "Londres subiu de novo hoje (+0,7%, a US$ 2.823 por tonelada) e quase 7% na semana, com os fundos desfazendo apostas na queda. Mas a safra mundial recorde de 191,6 milhões de sacas (USDA), puxada por Brasil e Vietnã, faz os meses mais distantes pagarem um pouco menos que hoje."
+      "texto": "Londres subiu cerca de 7,6% na semana, em parte porque fundos que apostavam na queda estão recomprando. Mas a safra recorde do Vietnã (33,2 milhões de sacas, pelo USDA) e a sobra de café prevista para 2027 seguram os preços dos próximos meses um pouco abaixo de hoje."
     },
     "espirito_santo": {
       "tendencia": "estavel",
-      "texto": "O CCCV voltou aos R$ 800, acima da média do mês (R$ 794,81), e a bolsa paga praticamente esse preço até meados de 2027. O calor forte e a falta de chuva previstos para o Natal no norte e noroeste do ES são o ponto que pode sustentar o preço; o dólar mais barato pesa contra."
+      "texto": "O CCCV acompanhou Londres e voltou a R$ 800, perto da média de dezembro (R$ 794,81). Para o verão, a previsão é de chuva acima da média e muito calor no ES por causa do El Niño forte: a chuva ajuda o grão a encher, mas o calor no norte capixaba é um ponto de atenção."
     }
   },
   "conilon": {
     "preco_hoje": 800.0,
     "variacao_dia": "subiu R$ 13,00 (+1,7%) em relação ao pregão anterior (R$ 787,00 em 21/12)",
     "tendencia_futuro": "estavel",
-    "texto_futuro": "Convertendo Londres para o CCCV: março/27 equivale a R$ 805,77 (R$ 5,77 ou 0,7% acima de hoje) e maio/27 a R$ 798,30 (praticamente igual). Depois o mercado paga um pouco menos: julho/27 R$ 793,89 (-0,8%), novembro/27 R$ 785,41 (-1,8%) e maio/28 R$ 780,32 (R$ 19,68 ou 2,5% abaixo). Ou seja, a bolsa não paga prêmio para esperar e aponta preço levemente menor no longo prazo.",
-    "curto_prazo": "Próximas semanas: Londres vem se recuperando da mínima de três anos (US$ 2.564 em meados de dezembro) porque os fundos, muito apostados na queda, estão recomprando, e os estoques da bolsa de robusta estão diminuindo. Em janeiro há o rebalanceamento dos fundos de índice, que pode trazer compras. Do lado da baixa, a colheita do Vietnã continua entrando e o dólar abaixo de R$ 5,70 reduz o preço em reais. Com as festas, o volume de negócios cai e o preço pode oscilar mais.",
-    "medio_prazo": "3 a 6 meses: o mundo deve ter mais café em 2026/27 (USDA: recorde de 191,6 milhões de sacas; Vietnã com 33,2 milhões), o que tende a segurar o robusta. O que pode mudar isso é o clima: o El Niño muito forte pode trazer calor e falta de água no norte do ES e seca no Vietnã. A partir de abril/maio a colheita do conilon capixaba aumenta a oferta local."
+    "texto_futuro": "Convertendo Londres para o CCCV, março/2027 equivale a cerca de R$ 805 (R$ 5 ou 0,6% acima de hoje). Daí em diante o mercado paga um pouco menos: maio/2027 cerca de R$ 796 (-0,5%), julho/2027 R$ 791 (-1,1%) e maio/2028 R$ 784 (-2,0%). Ou seja, quase nada de prêmio para esperar: o mercado vê o preço de lado, levemente para baixo.",
+    "curto_prazo": "Próximas semanas: o preço vinha subindo desde o mínimo de R$ 767 (15/12). A recompra dos fundos, que estão com a maior aposta na queda em mais de seis anos, pode continuar dando força. Por outro lado, a semana de festas tem pouco negócio e o preço pode oscilar mais. Vale olhar o clima no Brasil e as vendas do Vietnã.",
+    "medio_prazo": "3 a 6 meses: a colheita grande do Vietnã e a sobra mundial prevista pela StoneX (5,8 milhões de sacas em 2027) tendem a pesar no preço. O que pode mudar isso é o El Niño: se o calor forte prejudicar o enchimento do conilon no ES e em Rondônia, o preço pode reagir para cima."
   },
   "arabica": {
     "preco_hoje": 1539.0,
     "tendencia_futuro": "queda",
-    "texto": "O arábica dura ficou quase parado no CCCV, R$ 1.539,00 (+R$ 2,00), e o rio caiu R$ 6,00, para R$ 1.104,00. Nova York chegou a subir de manhã, mas fechou em queda de 1,5%, a 282,05 centavos por libra. A curva paga bem menos à frente: maio/27 equivale a R$ 1.475,06 (-4,1%) e março/28 a R$ 1.322,86 (-14,0%), pela grande safra de arábica esperada no Brasil (USDA: 49,2 milhões de sacas em 2026/27)."
+    "texto": "O arábica dura fechou ontem a R$ 1.539,00 (+R$ 2,00) e o rio a R$ 1.104,00 (-R$ 6,00). Em Nova York, março/2027 está em 285,85 centavos por libra-peso; os vencimentos seguintes pagam bem menos que hoje: maio/2027 equivale a cerca de R$ 1.472 (-4,4%) e março/2028 a R$ 1.323 (-14%), com o mercado esperando safra maior no Brasil e estoques da bolsa no maior nível em sete meses."
   },
   "fatores": [
-    {
-      "fator": "Fundos recomprando em Londres",
-      "efeito": "alta",
-      "explicacao": "Os fundos estavam muito apostados na queda do robusta; ao desfazer essa aposta, compram, e o preço sobe (quase 7% na semana)."
-    },
-    {
-      "fator": "Calor e seca no Natal no ES",
-      "efeito": "alta",
-      "explicacao": "O Incaper prevê até 36 °C no noroeste e 35 °C no norte no dia 24, sem chuva em nenhuma região, e há previsão de onda de calor até 1º de janeiro."
-    },
-    {
-      "fator": "Safra mundial recorde",
-      "efeito": "baixa",
-      "explicacao": "USDA prevê 191,6 milhões de sacas em 2026/27, com recordes no Brasil (72,5 milhões) e no Vietnã (33,2 milhões)."
-    },
-    {
-      "fator": "Dólar mais barato",
-      "efeito": "baixa",
-      "explicacao": "O dólar a R$ 5,65, queda de 4,7% no mês, diminui quanto o café vale em reais."
-    },
-    {
-      "fator": "Estoques de robusta na bolsa caindo",
-      "efeito": "alta",
-      "explicacao": "Os estoques certificados de robusta em Londres caíram para 61.350 toneladas, o que ajudou a disparar a recompra dos fundos."
-    }
+    {"fator": "Fundos recomprando", "efeito": "alta", "explicacao": "Os fundos têm a maior aposta na queda do robusta em mais de seis anos; quando recompram, o preço sobe."},
+    {"fator": "Safra recorde no Vietnã", "efeito": "baixa", "explicacao": "O USDA prevê 33,2 milhões de sacas no Vietnã e produção mundial recorde de 191,6 milhões, o que aumenta a oferta de robusta."},
+    {"fator": "El Niño forte no verão", "efeito": "neutro", "explicacao": "Inmet e Inpe preveem chuva acima da média e até 2°C a mais de calor no ES até março: ajuda o grão, mas o calor e as doenças são risco."},
+    {"fator": "Estoques da bolsa de NY", "efeito": "baixa", "explicacao": "Os estoques certificados de arábica chegaram a 467,4 mil sacas, maior nível em sete meses."},
+    {"fator": "Dólar", "efeito": "baixa", "explicacao": "O dólar está em R$ 5,66, quase 5% mais barato no mês, o que reduz o valor em reais do café vendido lá fora."}
   ],
-  "commodities": "O dólar subiu um pouco hoje (+0,2%, a R$ 5,65), mas segue o mais baixo do mês, o que tira força do café em reais. O petróleo subiu 3,6% hoje e o cacau 9% na semana, sinal de mais compras em matérias-primas.",
+  "commodities": "O dólar está em R$ 5,66, praticamente estável no dia e com queda de 4,9% no mês. O cacau subiu 9,4% na semana e o açúcar está estável.",
   "o_que_observar": [
-    "Se Londres se mantém acima de US$ 2.800 por tonelada",
-    "Calor e falta de chuva no norte e noroeste do ES entre o Natal e o Ano-Novo",
-    "Ritmo da colheita e das vendas no Vietnã",
-    "Dólar: se continuar caindo, o preço em reais fica pressionado",
-    "Rebalanceamento dos fundos de índice no começo de janeiro"
+    "Se os fundos continuam recomprando em Londres",
+    "Calor e chuva no norte do ES e em Rondônia",
+    "Ritmo de venda dos produtores do Vietnã",
+    "Pouco movimento na semana do Natal pode trazer oscilações maiores",
+    "Cotação do CCCV hoje à tarde"
   ],
   "noticias": [
-    {
-      "titulo": "Café arábica sobe a 288,50 cents em Nova York, e robusta sustenta ganhos em Londres com estoques e clima no radar",
-      "resumo": "Robusta subiu 1,19% na segunda e segue firme; fundos muito vendidos podem recomprar, mas a safra mundial recorde limita as altas.",
-      "fonte": "NX1 / Portal do Agronegócio",
-      "url": "https://nx1.com.br/2026/12/22/cafe-arabica-sobe-a-28850-cents-em-nova-york-e-robusta-sustenta-ganhos-em-londres-com-estoques-e-clima-no-radar/",
-      "data": "2026-12-22"
-    },
-    {
-      "titulo": "Natal de até 36 °C no ES: veja onde o calor será mais forte na véspera",
-      "resumo": "Incaper prevê até 36 °C no noroeste e sem chuva em nenhuma região no dia 24; Climatempo projeta onda de calor até 1º de janeiro.",
-      "fonte": "Folha Vitória",
-      "url": "https://www.folhavitoria.com.br/tempo/natal-de-ate-36c-no-es-veja-onde-o-calor-sera-mais-forte-na-vespera/",
-      "data": "2026-12-22"
-    },
-    {
-      "titulo": "Arabica coffee hits 7-week high",
-      "resumo": "Robusta se afasta da mínima de três anos com a queda dos estoques certificados em Londres e a recompra dos fundos (Reuters).",
-      "fonte": "Business Recorder / Reuters",
-      "url": "https://www.brecorder.com/news/40454446/arabica-coffee-hits-7-week-high",
-      "data": "2026-12-20"
-    },
-    {
-      "titulo": "Coffee: World Markets and Trade (dezembro de 2026)",
-      "resumo": "USDA prevê safra mundial recorde de 191,6 milhões de sacas em 2026/27, com Brasil em 72,5 milhões e Vietnã em 33,2 milhões.",
-      "fonte": "USDA FAS",
-      "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/12/coffee.pdf",
-      "data": "2026-12-02"
-    },
-    {
-      "titulo": "Robusta drives global green coffee exports to record high in 2025/26",
-      "resumo": "Exportações mundiais de robusta passaram de 50 milhões de sacas pela primeira vez, com o Vietnã respondendo por mais da metade (OIC).",
-      "fonte": "Daily Coffee News",
-      "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
-      "data": "2026-12-18"
-    },
-    {
-      "titulo": "El Niño muito forte deve marcar o verão e coloca Espírito Santo em alerta para temporais e calor",
-      "resumo": "Painel INPE/Inmet vê El Niño muito forte até fevereiro; conilon do norte e noroeste pode sofrer com calor e falta de água.",
-      "fonte": "ES Hoje",
-      "url": "https://eshoje.com.br/meio-ambiente/2026/12/el-nino-forte-es-alerta/",
-      "data": "2026-12-17"
-    }
+    {"titulo": "Café robusta sobe mais de 1% em Londres com clima no Brasil e possibilidade de recompra de posições", "resumo": "Robusta março fechou a US$ 2.812/t (+1,2%) com fundos muito vendidos podendo recomprar; USDA prevê safra mundial recorde.", "fonte": "Notícias Agrícolas", "url": "https://www.noticiasagricolas.com.br/noticia/433414", "data": "2026-12-21"},
+    {"titulo": "Café arábica recua em NY após altas da última semana; robusta sobe em Londres nesta 2ª", "resumo": "Arábica devolve parte da alta da sexta; semana de festas com pouca liquidez e atenção ao clima e ao El Niño.", "fonte": "Notícias Agrícolas", "url": "https://www.noticiasagricolas.com.br/noticia/433368", "data": "2026-12-21"},
+    {"titulo": "Verão terá calor e chuvas acima da média no Espírito Santo", "resumo": "Nota do Inmet e do Inpe prevê janeiro a março mais quentes e chuvosos no ES; chuva ajuda o café, mas pode favorecer doenças.", "fonte": "ES Hoje", "url": "https://eshoje.com.br/meio-ambiente/2026/12/verao-calor-espirito-santo/", "data": "2026-12-21"},
+    {"titulo": "El Niño muito forte deve marcar o verão e coloca Espírito Santo em alerta para temporais e calor", "resumo": "Chance de 79% de El Niño muito forte até fevereiro; regiões de conilon do norte e noroeste do ES estão entre as de risco.", "fonte": "ES Hoje", "url": "https://eshoje.com.br/meio-ambiente/2026/12/el-nino-forte-es-alerta/", "data": "2026-12-17"}
   ],
   "aviso": "Análise informativa baseada nos preços do dia e em notícias. Não é recomendação de compra ou venda."
 }
