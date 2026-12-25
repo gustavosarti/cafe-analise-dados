@@ -1,51 +1,51 @@
 {
   "data": "2026-12-25",
-  "gerado_em": "2026-12-25T06:50:00-03:00",
-  "titulo": "Natal sem pregão: conilon fica em R$ 817 e calor segue no radar",
-  "resumo": "Sem negócios no Natal, vale o último preço do CCCV: conilon a R$ 817,00 (24/12), alta de R$ 11,00 (+1,4%). Londres ainda paga menos que hoje para 2027: cerca de R$ 809 em maio e R$ 791 em maio/2028, pela oferta grande do Vietnã.",
+  "gerado_em": "2026-12-25T19:00:30-03:00",
+  "titulo": "Fechamento: Natal sem pregão, conilon segue em R$ 817 no CCCV",
+  "resumo": "O CCCV não publicou preço hoje (Natal, sem pregão): vale o de 24/12, conilon a R$ 817,00, alta de R$ 11,00 (+1,4%). Londres segue pagando um pouco menos para 2027: cerca de R$ 809 em maio e R$ 800 em setembro, pela oferta do Vietnã.",
   "expectativa": {
     "mundo": {
       "tendencia": "queda",
-      "texto": "Londres parou em US$ 2.889/t (março) depois de subir 8% na semana, com fundos desfazendo apostas na queda e o calor no Brasil. Mas todos os vencimentos seguintes pagam menos, porque a colheita do Vietnã está em 70% a 72% e a safra mundial deve ser grande."
+      "texto": "As bolsas não abriram no Natal e Londres ficou em US$ 2.889/t (março), depois de subir 8% na semana. Mesmo assim, todos os vencimentos seguintes pagam menos, porque a colheita do Vietnã avança e o robusta já cai 22,9% no ano com a oferta grande."
     },
     "espirito_santo": {
       "tendencia": "estavel",
-      "texto": "O CCCV subiu três dias seguidos e está R$ 20 acima da média de dezembro (R$ 796,67). O calor até 5 °C acima do normal, com pouca chuva até 4 de janeiro, mantém a atenção na lavoura da safra 2027 e pode segurar o preço local."
+      "texto": "O conilon no CCCV subiu de R$ 787 (21/12) para R$ 817 (24/12) e está acima da média de dezembro (R$ 796,67). A onda de calor, com até 5 °C a 7 °C acima do normal até o Ano Novo, mantém a atenção na lavoura da safra 2027 e pode segurar o preço local."
     }
   },
   "conilon": {
     "preco_hoje": 817.0,
-    "variacao_dia": "sem pregão hoje (Natal); no último dia (24/12) subiu R$ 11,00 (+1,4%) em relação a 23/12 (R$ 806,00)",
+    "variacao_dia": "sem cotação hoje (Natal); no último pregão (24/12) subiu R$ 11,00 (+1,4%) em relação a 23/12 (R$ 806,00)",
     "tendencia_futuro": "queda",
-    "texto_futuro": "Convertendo Londres para o CCCV, nenhum vencimento paga mais que hoje. Maio/2027 equivale a cerca de R$ 808,53 (R$ 8,47 ou 1,0% abaixo), setembro/2027 a R$ 800,05 (-2,1%) e maio/2028 a R$ 790,56 (R$ 26,44 ou 3,2% abaixo). A diferença é pequena: o mercado espera preço parecido ou um pouco menor, por causa da oferta do Vietnã.",
-    "curto_prazo": "Próximas semanas: com bolsas paradas no Natal e pouco movimento até o Ano Novo, o preço pode oscilar mais que o normal. O calor e a falta de chuva no ES até 4/1 podem dar sustentação; já o aumento das vendas dos produtores do Vietnã (cerca de 35% a mais na semana) pode pesar.",
-    "medio_prazo": "3 a 6 meses: a tendência de Londres é de preço um pouco menor, com a safra do Vietnã entrando no mercado e previsão de safra mundial de 190 milhões de sacas (USDA). O que pode mudar isso é o clima: se o calor prejudicar a granação do conilon no ES e em Rondônia, a safra 2027 pode vir menor e o preço local pode reagir."
+    "texto_futuro": "Nada mudou no dia porque as bolsas não abriram. Convertendo Londres para o CCCV, nenhum vencimento paga mais que R$ 817: maio/2027 equivale a cerca de R$ 808,53 (R$ 8,47 ou 1,0% abaixo), setembro/2027 a R$ 800,05 (2,1% abaixo) e maio/2028 a R$ 790,56 (R$ 26,44 ou 3,2% abaixo). A diferença é pequena: o mercado espera preço parecido ou um pouco menor, por causa da oferta do Vietnã.",
+    "curto_prazo": "Próximas semanas: as bolsas voltam na segunda-feira (28/12), ainda com pouco movimento até o Ano Novo, e o preço pode dar saltos maiores que o normal. O calor forte no ES pode dar sustentação; já as vendas dos produtores do Vietnã podem pesar.",
+    "medio_prazo": "3 a 6 meses: a tendência de Londres é de preço um pouco menor, com a safra do Vietnã entrando no mercado depois de um ano de queda forte. O que pode mudar isso é o clima: se o calor e a falta de chuva prejudicarem a granação do conilon no ES e em Rondônia, a safra 2027 pode vir menor e o preço local pode reagir."
   },
   "arabica": {
     "preco_hoje": 1605.0,
     "tendencia_futuro": "queda",
-    "texto": "Último preço do CCCV (24/12): arábica dura a R$ 1.605,00 e rio a R$ 1.147,00. Nova York fechou em 293,15 centavos por libra-peso (março/2027), queda de 0,8% no dia, mas alta de 7,2% na semana. Os próximos vencimentos pagam bem menos: maio/2027 equivale a cerca de R$ 1.544 (-3,8%) e março/2028 a R$ 1.375 (-14,3%), porque os estoques da bolsa dobraram desde novembro e o mercado espera mais café do Brasil."
+    "texto": "Sem cotação hoje; no CCCV de 24/12 a arábica dura ficou em R$ 1.605,00 e a rio em R$ 1.147,00. Nova York parou em 293,15 centavos por libra-peso (março/2027), com alta de 7,2% na semana. Os próximos vencimentos pagam menos: maio/2027 equivale a cerca de R$ 1.544 (-3,8%) e março/2028 a R$ 1.375 (-14,3%), porque o mercado espera mais café do Brasil e estoques maiores na bolsa."
   },
   "fatores": [
-    {"fator": "Calor e pouca chuva no ES", "efeito": "alta", "explicacao": "A Defesa Civil prevê calor até 5 °C acima da média até 4/1 e menos de 20 mm de chuva até 29/12, o que preocupa para a safra 2027."},
-    {"fator": "Fundos recomprando", "efeito": "alta", "explicacao": "Os fundos que apostavam na queda estão desfazendo posições, e isso fez Londres subir 8% na semana."},
-    {"fator": "Colheita e vendas no Vietnã", "efeito": "baixa", "explicacao": "A colheita chegou a 70%-72% com boa qualidade e os produtores venderam mais, aumentando a oferta de robusta."},
-    {"fator": "Safra mundial grande", "efeito": "baixa", "explicacao": "O USDA prevê 190 milhões de sacas no mundo em 2026/27 e 71,9 milhões no Brasil, o que limita as altas."},
-    {"fator": "Feriados de fim de ano", "efeito": "neutro", "explicacao": "Sem pregão no Natal e com pouco negócio até o Ano Novo, os preços podem dar saltos maiores com pouco volume."}
+    {"fator": "Onda de calor no ES", "efeito": "alta", "explicacao": "A Climatempo prevê calor de 5 °C a 7 °C acima da média até 1º de janeiro, com pouca chance de chuva, o que preocupa para a safra 2027."},
+    {"fator": "Fundos recomprando", "efeito": "alta", "explicacao": "Os fundos que apostavam na queda desfizeram posições, e Londres subiu 8% na semana antes do Natal."},
+    {"fator": "Colheita e vendas no Vietnã", "efeito": "baixa", "explicacao": "A colheita passou de 70% e os produtores aumentaram as vendas, colocando mais robusta no mercado."},
+    {"fator": "Ano de oferta grande", "efeito": "baixa", "explicacao": "Com a safra recorde do Brasil em 2026 e mais café do Vietnã, o robusta caiu 22,9% no ano em Londres e o conilon físico cerca de 34%."},
+    {"fator": "Feriados de fim de ano", "efeito": "neutro", "explicacao": "Sem pregão no Natal e com pouco negócio até o Ano Novo, os preços podem oscilar mais com pouco volume."}
   ],
-  "commodities": "O dólar ficou em R$ 5,6487, parado, mas cai 4,4% no mês, o que reduz o valor em reais do café exportado. As outras commodities tiveram pouca mudança.",
+  "commodities": "O dólar ficou parado em R$ 5,6487, mas cai 4,4% no mês, o que reduz o valor em reais do café exportado. As outras commodities também não negociaram hoje.",
   "o_que_observar": [
-    "Calor e chuva no norte do ES e em Rondônia até 4 de janeiro",
-    "Volta dos pregões na próxima semana, ainda com pouco movimento",
+    "Volta do CCCV e das bolsas na segunda-feira (28/12)",
+    "Calor e chuva no norte do ES e em Rondônia até o Ano Novo",
     "Se Londres passa de US$ 2.900 a US$ 3.000 por tonelada",
     "Vendas dos produtores do Vietnã",
     "Dólar perto de R$ 5,65"
   ],
   "noticias": [
-    {"titulo": "Calor intenso mantém Espírito Santo sob alerta até janeiro", "resumo": "Alerta da Defesa Civil com temperaturas até 5 °C acima da média até 4/1 e chuva abaixo de 20 mm entre 23 e 29/12.", "fonte": "Sim Notícias", "url": "https://simnoticias.com.br/cidades/calor-intenso-mantem-espirito-santo-sob-alerta-ate-janeiro/", "data": "2026-12-23"},
-    {"titulo": "Espírito Santo deve enfrentar onda de calor durante o Natal e o Réveillon", "resumo": "Climatempo prevê calor de 5 °C a 7 °C acima da média em várias regiões de 23/12 até cerca de 1º/1.", "fonte": "Montanhas Capixabas", "url": "https://www.montanhascapixabas.com.br/espirito-santo-deve-enfrentar-onda-de-calor-durante-o-natal-e-o-reveillon/", "data": "2026-12-22"},
-    {"titulo": "December Market Report", "resumo": "Colheita do Vietnã em 70%-72%, vendas dos produtores cerca de 35% maiores na semana; arábica subiu com real forte e recompra de fundos.", "fonte": "DRWakefield", "url": "https://drwakefield.com/market-reports/december-market-report-2026/", "data": "2026-12-21"},
-    {"titulo": "Café robusta cai 19% em Londres com safra do Vietnã, e arábica resiste no Brasil", "resumo": "Itaú BBA aponta queda do robusta pela colheita vietnamita, estoques de arábica da ICE dobrando e exportações do Brasil de 4,43 milhões de sacas em novembro.", "fonte": "NX1 / Portal do Agronegócio", "url": "https://nx1.com.br/2026/12/17/cafe-robusta-cai-19-em-londres-com-safra-do-vietna-e-arabica-resiste-no-brasil/", "data": "2026-12-17"}
+    {"titulo": "2026 foi de perdas no mercado internacional de café e de intensa volatilidade", "resumo": "Safras & Mercado mostra robusta 22,9% mais barato no ano em Londres e conilon tipo 7/8 perto de R$ 810, ante R$ 1.230 no começo do ano.", "fonte": "Safras & Mercado", "url": "https://safras.com.br/2026-foi-de-perdas-no-mercado-internacional-de-cafe-e-de-intensa-volatilidade/", "data": "2026-12-23"},
+    {"titulo": "Natal de fornalha: onda de calor chega ao ES e deve durar até o ano-novo", "resumo": "Climatempo prevê temperaturas de 5 °C a 7 °C acima da média no ES até 1º de janeiro, com sol forte e menos chuva.", "fonte": "A Gazeta", "url": "https://www.agazeta.com.br/clima/natal-de-fornalha-onda-de-calor-chega-ao-es-e-deve-durar-ate-o-ano-novo-1226", "data": "2026-12-22"},
+    {"titulo": "Verão no ES terá calor de até 7°C acima da média e previsão de chuva volumosa", "resumo": "El Niño forte no verão, com calor acima do normal e chuva irregular; Inmet aponta menos chuva no ES na semana do Natal.", "fonte": "ES Hoje", "url": "https://eshoje.com.br/meio-ambiente/2026/12/verao-no-es-calor-acima-da-media/", "data": "2026-12-21"},
+    {"titulo": "December Market Report", "resumo": "Colheita do Vietnã em 70%-72%, vendas dos produtores maiores na semana e recompra dos fundos no arábica.", "fonte": "DRWakefield", "url": "https://drwakefield.com/market-reports/december-market-report-2026/", "data": "2026-12-21"}
   ],
   "aviso": "Análise informativa baseada nos preços do dia e em notícias. Não é recomendação de compra ou venda."
 }
