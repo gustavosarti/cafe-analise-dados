@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T18:45:18-03:00",
+  "gerado_em": "2026-12-25T19:00:12-03:00",
   "cccv": {
     "mes": "dezembro",
     "ano": 2026,
@@ -140,7 +140,7 @@
   "dolar": {
     "cotacao": 5.6487,
     "var_dia_pct": 0,
-    "var_mes_pct": -4.3646829763819595,
+    "var_mes_pct": -2.9633065347351115,
     "fonte": "TradingView"
   },
   "robusta": {
