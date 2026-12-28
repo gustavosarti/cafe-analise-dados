@@ -1,51 +1,53 @@
 {
-  "data": "2026-12-25",
-  "gerado_em": "2026-12-25T19:00:30-03:00",
-  "titulo": "Fechamento: Natal sem pregão, conilon segue em R$ 817 no CCCV",
-  "resumo": "O CCCV não publicou preço hoje (Natal, sem pregão): vale o de 24/12, conilon a R$ 817,00, alta de R$ 11,00 (+1,4%). Londres segue pagando um pouco menos para 2027: cerca de R$ 809 em maio e R$ 800 em setembro, pela oferta do Vietnã.",
+  "data": "2026-12-28",
+  "gerado_em": "2026-12-28T06:55:00-03:00",
+  "titulo": "Conilon fecha o ano em alta no CCCV, mas futuro paga um pouco menos",
+  "resumo": "O conilon fechou a R$ 817,00 no CCCV na quinta (24/12), alta de R$ 11,00 (+1,4%) e o maior preço desde 3/12. Londres paga de R$ 8 a R$ 26 a menos por saca para os próximos meses, porque o Vietnã está colhendo uma safra recorde.",
   "expectativa": {
     "mundo": {
       "tendencia": "queda",
-      "texto": "As bolsas não abriram no Natal e Londres ficou em US$ 2.889/t (março), depois de subir 8% na semana. Mesmo assim, todos os vencimentos seguintes pagam menos, porque a colheita do Vietnã avança e o robusta já cai 22,9% no ano com a oferta grande."
+      "texto": "Londres subiu mais de 8% na semana, mas os próximos meses ainda valem um pouco menos que hoje. A safra recorde do Vietnã e a previsão de sobra de café no mundo em 2027 seguram o preço. Do outro lado, os fundos apostaram muito na queda e, se desfizerem essas apostas, o preço pode dar novos saltos."
     },
     "espirito_santo": {
       "tendencia": "estavel",
-      "texto": "O conilon no CCCV subiu de R$ 787 (21/12) para R$ 817 (24/12) e está acima da média de dezembro (R$ 796,67). A onda de calor, com até 5 °C a 7 °C acima do normal até o Ano Novo, mantém a atenção na lavoura da safra 2027 e pode segurar o preço local."
+      "texto": "No CCCV, o conilon subiu de R$ 767,00 (15/12) para R$ 817,00 (24/12) e deve seguir Londres de perto. O verão deve ser mais chuvoso que o normal no ES, o que ajuda a formar os grãos da safra 2027. Mas chuva demais ou muito concentrada pode trazer doenças."
     }
   },
   "conilon": {
     "preco_hoje": 817.0,
-    "variacao_dia": "sem cotação hoje (Natal); no último pregão (24/12) subiu R$ 11,00 (+1,4%) em relação a 23/12 (R$ 806,00)",
+    "variacao_dia": "subiu R$ 11,00 (+1,4%) em relação ao pregão anterior (23/12); último preço publicado é de 24/12, por causa do feriado de Natal",
     "tendencia_futuro": "queda",
-    "texto_futuro": "Nada mudou no dia porque as bolsas não abriram. Convertendo Londres para o CCCV, nenhum vencimento paga mais que R$ 817: maio/2027 equivale a cerca de R$ 808,53 (R$ 8,47 ou 1,0% abaixo), setembro/2027 a R$ 800,05 (2,1% abaixo) e maio/2028 a R$ 790,56 (R$ 26,44 ou 3,2% abaixo). A diferença é pequena: o mercado espera preço parecido ou um pouco menor, por causa da oferta do Vietnã.",
-    "curto_prazo": "Próximas semanas: as bolsas voltam na segunda-feira (28/12), ainda com pouco movimento até o Ano Novo, e o preço pode dar saltos maiores que o normal. O calor forte no ES pode dar sustentação; já as vendas dos produtores do Vietnã podem pesar.",
-    "medio_prazo": "3 a 6 meses: a tendência de Londres é de preço um pouco menor, com a safra do Vietnã entrando no mercado depois de um ano de queda forte. O que pode mudar isso é o clima: se o calor e a falta de chuva prejudicarem a granação do conilon no ES e em Rondônia, a safra 2027 pode vir menor e o preço local pode reagir."
+    "texto_futuro": "Convertendo Londres para reais, todos os próximos vencimentos ficam abaixo do preço de hoje no CCCV: maio/27 sai por volta de R$ 808,53 (-R$ 8,47, -1,0%), setembro/27 por R$ 800,06 (-2,1%) e maio/28 por R$ 790,57 (-R$ 26,43, -3,2%). É uma queda pequena e gradual: o mercado não espera desabar, mas também não paga mais para esperar.",
+    "curto_prazo": "Próximas semanas: Londres subiu de US$ 2.753/t (19/12) para US$ 2.889/t (24/12). Com os fundos apostando muito na queda (maior aposta em mais de 6 anos), qualquer notícia de clima ruim no Brasil pode fazê-los recomprar e puxar o preço para cima. A volta das vendas do Vietnã depois das festas pode frear essa alta. A semana tem feriado e pouco movimento, então os preços podem oscilar mais.",
+    "medio_prazo": "3 a 6 meses: a safra recorde do Vietnã (33,2 milhões de sacas, segundo o USDA) e a previsão de sobra mundial de 5,8 milhões de sacas em 2027 (StoneX) tendem a pesar no preço. O clima no ES durante o enchimento dos grãos e a estimativa da Conab para a safra 2027 vão dizer se o conilon brasileiro chega com mais ou menos oferta."
   },
   "arabica": {
     "preco_hoje": 1605.0,
     "tendencia_futuro": "queda",
-    "texto": "Sem cotação hoje; no CCCV de 24/12 a arábica dura ficou em R$ 1.605,00 e a rio em R$ 1.147,00. Nova York parou em 293,15 centavos por libra-peso (março/2027), com alta de 7,2% na semana. Os próximos vencimentos pagam menos: maio/2027 equivale a cerca de R$ 1.544 (-3,8%) e março/2028 a R$ 1.375 (-14,3%), porque o mercado espera mais café do Brasil e estoques maiores na bolsa."
+    "texto": "O arábica dura fechou a R$ 1.605,00 no CCCV (+R$ 11,00, +0,7%) e o rio ficou parado em R$ 1.147,00. Nova York está em 293,15 centavos/libra e subiu 7,2% na semana, mas os estoques da bolsa estão no maior nível em 7 meses. Os vencimentos futuros pagam bem menos que hoje: maio/27 cerca de R$ 1.544,11 (-3,8%) e março/28 R$ 1.375,25 (-14,3%)."
   },
   "fatores": [
-    {"fator": "Onda de calor no ES", "efeito": "alta", "explicacao": "A Climatempo prevê calor de 5 °C a 7 °C acima da média até 1º de janeiro, com pouca chance de chuva, o que preocupa para a safra 2027."},
-    {"fator": "Fundos recomprando", "efeito": "alta", "explicacao": "Os fundos que apostavam na queda desfizeram posições, e Londres subiu 8% na semana antes do Natal."},
-    {"fator": "Colheita e vendas no Vietnã", "efeito": "baixa", "explicacao": "A colheita passou de 70% e os produtores aumentaram as vendas, colocando mais robusta no mercado."},
-    {"fator": "Ano de oferta grande", "efeito": "baixa", "explicacao": "Com a safra recorde do Brasil em 2026 e mais café do Vietnã, o robusta caiu 22,9% no ano em Londres e o conilon físico cerca de 34%."},
-    {"fator": "Feriados de fim de ano", "efeito": "neutro", "explicacao": "Sem pregão no Natal e com pouco negócio até o Ano Novo, os preços podem oscilar mais com pouco volume."}
+    {"fator": "Safra recorde no Vietnã", "efeito": "baixa", "explicacao": "O maior produtor de robusta está colhendo cerca de 33,2 milhões de sacas, o que aumenta a oferta mundial nos próximos meses."},
+    {"fator": "Fundos apostando na queda", "efeito": "alta", "explicacao": "Os fundos têm a maior aposta na queda do robusta em mais de 6 anos; quando desfazem essas apostas, eles precisam comprar, o que pode empurrar o preço para cima."},
+    {"fator": "Sobra de café no mundo em 2027", "efeito": "baixa", "explicacao": "A StoneX prevê sobra mundial de 5,8 milhões de sacas em 2027, menor que em 2026, mas ainda sobra."},
+    {"fator": "Clima no ES", "efeito": "neutro", "explicacao": "A previsão é de verão com chuva acima da média e mais calor; ajuda a encher os grãos, mas o excesso pode trazer doenças e atrapalhar o trato."},
+    {"fator": "Produtor brasileiro vendendo devagar", "efeito": "alta", "explicacao": "Até 9/12, o Brasil tinha vendido 62% da safra 2026/27, contra 73% na média de cinco anos, o que deixa menos café disponível no mercado agora."},
+    {"fator": "Estoques de arábica na bolsa", "efeito": "baixa", "explicacao": "Os estoques da bolsa de Nova York chegaram a 467.411 sacas, o maior nível em 7 meses, o que pesa no arábica."}
   ],
-  "commodities": "O dólar ficou parado em R$ 5,6487, mas cai 4,4% no mês, o que reduz o valor em reais do café exportado. As outras commodities também não negociaram hoje.",
+  "commodities": "O dólar está em R$ 5,65, praticamente parado no mês, então quase não mexeu no preço em reais. O cacau subiu 8,8% na semana, e açúcar, milho e soja tiveram pouca variação.",
   "o_que_observar": [
-    "Volta do CCCV e das bolsas na segunda-feira (28/12)",
-    "Calor e chuva no norte do ES e em Rondônia até o Ano Novo",
-    "Se Londres passa de US$ 2.900 a US$ 3.000 por tonelada",
-    "Vendas dos produtores do Vietnã",
-    "Dólar perto de R$ 5,65"
+    "Primeiro preço do CCCV depois do Natal (segunda, 28/12)",
+    "Ritmo de vendas do Vietnã depois das festas",
+    "Relatório dos fundos (COT): se começam a desfazer as apostas na queda",
+    "Distribuição da chuva no norte do ES em janeiro",
+    "Estoques de arábica na bolsa de Nova York"
   ],
   "noticias": [
-    {"titulo": "2026 foi de perdas no mercado internacional de café e de intensa volatilidade", "resumo": "Safras & Mercado mostra robusta 22,9% mais barato no ano em Londres e conilon tipo 7/8 perto de R$ 810, ante R$ 1.230 no começo do ano.", "fonte": "Safras & Mercado", "url": "https://safras.com.br/2026-foi-de-perdas-no-mercado-internacional-de-cafe-e-de-intensa-volatilidade/", "data": "2026-12-23"},
-    {"titulo": "Natal de fornalha: onda de calor chega ao ES e deve durar até o ano-novo", "resumo": "Climatempo prevê temperaturas de 5 °C a 7 °C acima da média no ES até 1º de janeiro, com sol forte e menos chuva.", "fonte": "A Gazeta", "url": "https://www.agazeta.com.br/clima/natal-de-fornalha-onda-de-calor-chega-ao-es-e-deve-durar-ate-o-ano-novo-1226", "data": "2026-12-22"},
-    {"titulo": "Verão no ES terá calor de até 7°C acima da média e previsão de chuva volumosa", "resumo": "El Niño forte no verão, com calor acima do normal e chuva irregular; Inmet aponta menos chuva no ES na semana do Natal.", "fonte": "ES Hoje", "url": "https://eshoje.com.br/meio-ambiente/2026/12/verao-no-es-calor-acima-da-media/", "data": "2026-12-21"},
-    {"titulo": "December Market Report", "resumo": "Colheita do Vietnã em 70%-72%, vendas dos produtores maiores na semana e recompra dos fundos no arábica.", "fonte": "DRWakefield", "url": "https://drwakefield.com/market-reports/december-market-report-2026/", "data": "2026-12-21"}
+    {"titulo": "Café arábica recua mais de 2% em NY com avanço dos estoques, enquanto robusta sobe em Londres", "resumo": "Os estoques de arábica da bolsa chegaram ao maior nível em 7 meses, e Londres subiu com os fundos apostando muito na queda e com o produtor brasileiro vendendo devagar.", "fonte": "Notícias Agrícolas", "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433497-cafe-arabica-recua-mais-de-2-em-ny-com-avanco-dos-estoques-enquanto-robusta-sobe-em-londres.html", "data": "2026-12-22"},
+    {"titulo": "Café robusta sobe mais de 1% em Londres com clima no Brasil e possibilidade de recompra de posições", "resumo": "Londres teve a maior alta em uma semana e meia, mas a safra recorde mundial (USDA) e a do Vietnã limitam a subida.", "fonte": "Notícias Agrícolas", "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433414-cafe-robusta-sobe-mais-de-1-em-londres-com-clima-no-brasil-e-possibilidade-de-recompra-de-posicoes.html", "data": "2026-12-21"},
+    {"titulo": "Café robusta sobe mais de 1% em Londres, enquanto arábica recua em NY nesta 3ª feira", "resumo": "Semana curta de festas e pouco movimento deixam os preços mais sensíveis a qualquer notícia.", "fonte": "Notícias Agrícolas", "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433479-cafe-robusta-sobe-mais-de-1-em-londres-enquanto-arabica-recua-em-ny-nesta-3-feira.html", "data": "2026-12-22"},
+    {"titulo": "Verão mais chuvoso pode favorecer safra de café no ES, mas cenário exige atenção", "resumo": "Inmet e Inpe preveem de 100 a 200 mm de chuva acima da média no ES no 1º trimestre de 2027; ajuda o enchimento dos grãos, mas o excesso favorece doenças.", "fonte": "Folha Vitória", "url": "https://www.folhavitoria.com.br/economia/agronegocio/verao-mais-chuvoso-pode-favorecer-safra-de-cafe-no-es-mas-cenario-exige-atencao/", "data": "2026-12-22"},
+    {"titulo": "Verão no ES terá calor de até 7°C acima da média e previsão de chuva volumosa", "resumo": "A Climatempo prevê verão muito quente e chuvoso no ES por causa de um El Niño forte.", "fonte": "ES Hoje", "url": "https://eshoje.com.br/meio-ambiente/2026/12/verao-no-es-calor-acima-da-media/", "data": "2026-12-21"}
   ],
   "aviso": "Análise informativa baseada nos preços do dia e em notícias. Não é recomendação de compra ou venda."
 }
