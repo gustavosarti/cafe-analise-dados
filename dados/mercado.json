@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-29T18:54:31-03:00",
+  "gerado_em": "2026-12-29T22:19:32-03:00",
   "cccv": {
     "mes": "dezembro",
     "ano": 2026,
@@ -150,9 +150,9 @@
     }
   },
   "dolar": {
-    "cotacao": 5.6733,
-    "var_dia_pct": -0.12674940586216168,
-    "var_mes_pct": 0.38573829956648353,
+    "cotacao": 5.6739,
+    "var_dia_pct": 0.010575855322290198,
+    "var_mes_pct": 2.081609154042666,
     "fonte": "TradingView"
   },
   "robusta": {
@@ -325,17 +325,17 @@
     "milho": {
       "simbolo": "CBOT:ZC1!",
       "nome": "Milho (Chicago)",
-      "preco": 445.75,
-      "var_dia_pct": 1.8857142857142857,
-      "var_semana_pct": -0.6685236768802229,
-      "var_mes_pct": 0.9626274065685164,
-      "var_3m_pct": -14.60727969348659,
-      "var_ano_pct": -0.9444444444444444,
+      "preco": 444.75,
+      "var_dia_pct": -0.2243409983174425,
+      "var_semana_pct": 0.39503386004514673,
+      "var_mes_pct": -3.7337662337662336,
+      "var_3m_pct": -11.22754491017964,
+      "var_ano_pct": 0.6221719457013575,
       "max_52s": 549.75,
       "min_52s": 403.75,
-      "sma50": 448.1,
-      "sma200": 461.73875,
-      "rsi": 48.441682600496605,
+      "sma50": 447.655,
+      "sma200": 461.6925,
+      "rsi": 47.62273854837955,
       "sinal_tecnico": -0.2212121212121212,
       "fonte": "TradingView",
       "unidade": "US¢/bushel"
@@ -343,17 +343,17 @@
     "soja": {
       "simbolo": "CBOT:ZS1!",
       "nome": "Soja (Chicago)",
-      "preco": 1261.25,
-      "var_dia_pct": 0.5982053838484547,
-      "var_semana_pct": -2.4555297757153904,
-      "var_mes_pct": 0.49800796812749004,
-      "var_3m_pct": -2.7376132639290534,
-      "var_ano_pct": 17.325581395348838,
+      "preco": 1260,
+      "var_dia_pct": -0.09910802775024777,
+      "var_semana_pct": -0.6700827749310209,
+      "var_mes_pct": -0.4542761208769504,
+      "var_3m_pct": -2.4012393493415956,
+      "var_ano_pct": 18.44888366627497,
       "max_52s": 1335.25,
       "min_52s": 1037.75,
-      "sma50": 1245.215,
-      "sma200": 1218.6875,
-      "rsi": 50.77805819734612,
+      "sma50": 1245.04,
+      "sma200": 1219.21125,
+      "rsi": 50.36933229887308,
       "sinal_tecnico": 0.11212121212121212,
       "fonte": "TradingView",
       "unidade": "US¢/bushel"
@@ -361,36 +361,36 @@
     "petroleo_brent": {
       "simbolo": "ICEEUR:BRN1!",
       "nome": "Petróleo Brent",
-      "preco": 87.18,
-      "var_dia_pct": -0.9205591544493557,
-      "var_semana_pct": -3.880926130099224,
-      "var_mes_pct": -5.074041811846686,
-      "var_3m_pct": -8.931369476653083,
-      "var_ano_pct": 43.81392279775653,
+      "preco": 86.57,
+      "var_dia_pct": -0.6997017664602129,
+      "var_semana_pct": -5.18072289156627,
+      "var_mes_pct": -4.469212094460397,
+      "var_3m_pct": -11.3557239402007,
+      "var_ano_pct": 41.454248366013054,
       "max_52s": 119.5,
       "min_52s": 59.75,
-      "sma50": 95.31120000000001,
-      "sma200": 94.83935,
-      "rsi": 42.83058117448373,
-      "sinal_tecnico": -0.4666666666666667,
+      "sma50": 94.8668,
+      "sma200": 94.7725,
+      "rsi": 41.73640847411631,
+      "sinal_tecnico": -0.3090909090909091,
       "fonte": "TradingView",
       "unidade": "US$/barril"
     },
     "indice_dolar": {
       "simbolo": "TVC:DXY",
       "nome": "Índice do dólar (DXY)",
-      "preco": 106.805,
-      "var_dia_pct": 0.36177410261229576,
-      "var_semana_pct": 0.5867284473828,
-      "var_mes_pct": 2.8662512400196607,
-      "var_3m_pct": 5.322065320290317,
-      "var_ano_pct": 8.930228763169435,
+      "preco": 106.764,
+      "var_dia_pct": -0.008429097243685521,
+      "var_semana_pct": 0.5983284493399456,
+      "var_mes_pct": 2.623155668765319,
+      "var_3m_pct": 5.222490513970326,
+      "var_ano_pct": 8.931741659014376,
       "max_52s": 106.828,
       "min_52s": 95.551,
-      "sma50": 103.91768,
-      "sma200": 100.93967500000001,
-      "rsi": 68.83882509812821,
-      "sinal_tecnico": 0.41883116883116883,
+      "sma50": 104.01773999999999,
+      "sma200": 100.977425,
+      "rsi": 68.45295650942133,
+      "sinal_tecnico": 0.4642857142857143,
       "fonte": "TradingView",
       "unidade": "pontos"
     }
@@ -413,7 +413,7 @@
           "preco_bolsa": 2810,
           "vs_hoje_bolsa_pct": -1.89,
           "cccv_estimado": 789.62,
-          "vs_hoje_cccv_pct": -2.27
+          "vs_hoje_cccv_pct": -2.28
         },
         {
           "vencimento": "Set/27",
@@ -426,7 +426,7 @@
           "vencimento": "Nov/27",
           "preco_bolsa": 2783,
           "vs_hoje_bolsa_pct": -2.83,
-          "cccv_estimado": 780.43,
+          "cccv_estimado": 780.42,
           "vs_hoje_cccv_pct": -3.41
         },
         {
@@ -451,7 +451,7 @@
           "vs_hoje_cccv_pct": -3.88
         }
       ],
-      "diferencial_cccv_rs_saca": -166.9,
+      "diferencial_cccv_rs_saca": -167.0,
       "contrato_referencia": "Mar/27",
       "resumo": {
         "acima_de_hoje": 0,
@@ -477,32 +477,32 @@
           "vencimento": "Jul/27",
           "preco_bolsa": 268.4,
           "vs_hoje_bolsa_pct": -4.84,
-          "cccv_estimado": 1473.56,
+          "cccv_estimado": 1473.55,
           "vs_hoje_cccv_pct": -6.5
         },
         {
           "vencimento": "Set/27",
           "preco_bolsa": 263.25,
           "vs_hoje_bolsa_pct": -6.67,
-          "cccv_estimado": 1434.92,
+          "cccv_estimado": 1434.9,
           "vs_hoje_cccv_pct": -8.95
         },
         {
           "vencimento": "Dez/27",
           "preco_bolsa": 257.6,
           "vs_hoje_bolsa_pct": -8.67,
-          "cccv_estimado": 1392.52,
+          "cccv_estimado": 1392.5,
           "vs_hoje_cccv_pct": -11.64
         },
         {
           "vencimento": "Mar/28",
           "preco_bolsa": 253.15,
           "vs_hoje_bolsa_pct": -10.25,
-          "cccv_estimado": 1359.12,
+          "cccv_estimado": 1359.1,
           "vs_hoje_cccv_pct": -13.76
         }
       ],
-      "diferencial_cccv_rs_saca": -540.64,
+      "diferencial_cccv_rs_saca": -540.86,
       "contrato_referencia": "Mar/27",
       "resumo": {
         "acima_de_hoje": 0,
