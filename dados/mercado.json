@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30T18:38:12-03:00",
+  "gerado_em": "2026-12-30T22:01:22-03:00",
   "cccv": {
     "mes": "dezembro",
     "ano": 2026,
@@ -158,7 +158,7 @@
   "dolar": {
     "cotacao": 5.7164,
     "var_dia_pct": 0.7596989406518236,
-    "var_mes_pct": 2.8462451872908474,
+    "var_mes_pct": 2.656011493220794,
     "fonte": "TradingView"
   },
   "robusta": {
@@ -385,18 +385,18 @@
     "indice_dolar": {
       "simbolo": "TVC:DXY",
       "nome": "Índice do dólar (DXY)",
-      "preco": 106.98,
-      "var_dia_pct": 0.193869236604767,
-      "var_semana_pct": 0.8018543470681897,
-      "var_mes_pct": 2.83077810352286,
-      "var_3m_pct": 5.4353718030848075,
-      "var_ano_pct": 9.152127333945515,
+      "preco": 106.977,
+      "var_dia_pct": -0.0037389816883284673,
+      "var_semana_pct": 0.6122679307036948,
+      "var_mes_pct": 2.473298529623074,
+      "var_3m_pct": 4.862962672521956,
+      "var_ano_pct": 8.885767504351282,
       "max_52s": 107.02,
       "min_52s": 95.551,
-      "sma50": 104.02206,
-      "sma200": 100.978505,
-      "rsi": 70.15316395361535,
-      "sinal_tecnico": 0.6461038961038961,
+      "sma50": 104.12780000000001,
+      "sma200": 101.01521000000001,
+      "rsi": 70.08844949269097,
+      "sinal_tecnico": 0.30194805194805197,
       "fonte": "TradingView",
       "unidade": "pontos"
     }
