@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-31T22:22:50-03:00",
+  "gerado_em": "2027-01-01T06:41:05-03:00",
   "cccv": {
-    "mes": "dezembro",
-    "ano": 2026,
+    "mes": "janeiro",
+    "ano": 2027,
     "unidade": "R$/saca 60 kg",
     "ultimo": {
       "dia": 30,
@@ -20,139 +20,12 @@
       "mes": "dezembro",
       "ano": 2026
     },
-    "ultimo_e_do_mes_anterior": false,
-    "dias": [
-      {
-        "dia": 1,
-        "dura": 1528.0,
-        "rio": 1090.0,
-        "conilon": 822.0
-      },
-      {
-        "dia": 2,
-        "dura": 1530.0,
-        "rio": 1067.0,
-        "conilon": 818.0
-      },
-      {
-        "dia": 3,
-        "dura": 1540.0,
-        "rio": 1095.0,
-        "conilon": 832.0
-      },
-      {
-        "dia": 4,
-        "dura": 1528.0,
-        "rio": 1100.0,
-        "conilon": 824.0
-      },
-      {
-        "dia": 7,
-        "dura": 1490.0,
-        "rio": 1075.0,
-        "conilon": 806.0
-      },
-      {
-        "dia": 8,
-        "dura": 1493.0,
-        "rio": 1087.0,
-        "conilon": 800.0
-      },
-      {
-        "dia": 9,
-        "dura": 1490.0,
-        "rio": 1083.0,
-        "conilon": 796.0
-      },
-      {
-        "dia": 10,
-        "dura": 1461.0,
-        "rio": 1041.0,
-        "conilon": 790.0
-      },
-      {
-        "dia": 11,
-        "dura": 1450.0,
-        "rio": 1031.0,
-        "conilon": 774.0
-      },
-      {
-        "dia": 14,
-        "dura": 1452.0,
-        "rio": 1045.0,
-        "conilon": 769.0
-      },
-      {
-        "dia": 15,
-        "dura": 1476.0,
-        "rio": 1059.0,
-        "conilon": 767.0
-      },
-      {
-        "dia": 16,
-        "dura": 1451.0,
-        "rio": 1025.0,
-        "conilon": 769.0
-      },
-      {
-        "dia": 17,
-        "dura": 1488.0,
-        "rio": 1066.0,
-        "conilon": 771.0
-      },
-      {
-        "dia": 18,
-        "dura": 1502.0,
-        "rio": 1086.0,
-        "conilon": 792.0
-      },
-      {
-        "dia": 21,
-        "dura": 1537.0,
-        "rio": 1110.0,
-        "conilon": 787.0
-      },
-      {
-        "dia": 22,
-        "dura": 1539.0,
-        "rio": 1104.0,
-        "conilon": 800.0
-      },
-      {
-        "dia": 23,
-        "dura": 1594.0,
-        "rio": 1147.0,
-        "conilon": 806.0
-      },
-      {
-        "dia": 24,
-        "dura": 1605.0,
-        "rio": 1147.0,
-        "conilon": 817.0
-      },
-      {
-        "dia": 28,
-        "dura": 1593.0,
-        "rio": 1144.0,
-        "conilon": 817.0
-      },
-      {
-        "dia": 29,
-        "dura": 1576.0,
-        "rio": 1132.0,
-        "conilon": 808.0
-      },
-      {
-        "dia": 30,
-        "dura": 1580.0,
-        "rio": 1137.0,
-        "conilon": 807.0
-      }
-    ],
+    "ultimo_e_do_mes_anterior": true,
+    "dias": [],
     "media_mes": {
-      "dura": 1519.19,
-      "rio": 1089.1,
-      "conilon": 798.67
+      "dura": null,
+      "rio": null,
+      "conilon": null
     }
   },
   "dolar": {
@@ -334,7 +207,7 @@
       "preco": 442,
       "var_dia_pct": -0.45045045045045046,
       "var_semana_pct": -1.3392857142857142,
-      "var_mes_pct": -3.0701754385964914,
+      "var_mes_pct": -3.9652362846279194,
       "var_3m_pct": -11.864406779661017,
       "var_ano_pct": 0.340522133938706,
       "max_52s": 549.75,
@@ -352,7 +225,7 @@
       "preco": 1269.5,
       "var_dia_pct": 0.7339813529061694,
       "var_semana_pct": -1.436335403726708,
-      "var_mes_pct": 0.6740681998413958,
+      "var_mes_pct": -0.11801730920535011,
       "var_3m_pct": -1.0522213561964147,
       "var_ano_pct": 19.623085983510013,
       "max_52s": 1335.25,
@@ -388,7 +261,7 @@
       "preco": 107.445,
       "var_dia_pct": 0.4337218758471118,
       "var_semana_pct": 1.052423678122002,
-      "var_mes_pct": 2.9215958618707765,
+      "var_mes_pct": 2.5825854496849328,
       "var_3m_pct": 5.321714240903375,
       "var_ano_pct": 9.362117927264947,
       "max_52s": 107.506,
