@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2027-01-01T18:58:12-03:00",
+  "gerado_em": "2027-01-01T22:12:31-03:00",
   "cccv": {
     "mes": "janeiro",
     "ano": 2027,
@@ -31,7 +31,7 @@
   "dolar": {
     "cotacao": 5.7164,
     "var_dia_pct": 0,
-    "var_mes_pct": 2.222778562615115,
+    "var_mes_pct": 2.286798124753974,
     "fonte": "TradingView"
   },
   "robusta": {
@@ -189,7 +189,7 @@
       "preco": 5161,
       "var_dia_pct": -3.0069535801541063,
       "var_semana_pct": -10.305874174487313,
-      "var_mes_pct": -0.616214134411708,
+      "var_mes_pct": -1.9939232814280288,
       "var_3m_pct": -5.992714025500911,
       "var_ano_pct": -15.53191489361702,
       "max_52s": 6821,
